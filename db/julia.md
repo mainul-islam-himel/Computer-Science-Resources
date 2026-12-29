@@ -50,7 +50,7 @@
 - [Julia.jl](https://github.com/svaksha/Julia.jl)
 - [Julia in One Video](https://www.youtube.com/watch?v=sE67bP2PnOo)
 - [Introduction to Julia for Pythonistas](https://www.youtube.com/watch?v=Cj6bjqS5otM)
-- [Why I use Julia for Quantum Physics](https://www.youtube.com/watch?v=87Bo1rwmVwQ)
+- [Why I use Julia for Quantum Physics](https://www.youtube.com/watch?v=4giNd6HLUQg)
 - [First Steps with Julia for Numerical Computing](https://www.youtube.com/watch?v=gaJorAU644o)
 - [Julia for Data Analysis and Beyond](https://www.youtube.com/watch?v=DRKKAFYM9yo)
 </details>

@@ -28,13 +28,13 @@
 - [EE3054 Exercises](http://eeweb.poly.edu/iselesni/EE3054/EE3054_Exercises.pdf)
 - [Lectures Slides Michael D. Adams](https://www.ece.uvic.ca/~frodo/sigsysbook/downloads/lecture_slides_for_signals_and_systems-2016-01-25.pdf)
 - [Continuous-Time Signals and Systems](https://www.ece.uvic.ca/~frodo/sigsysbook/downloads/continuous_time_signals_and_systems-2013-09-11-uvic.pdf)
-- [EECE 301 Signals & Systems](http://www.ws.binghamton.edu/fowler/fowler%20personal%20page/EE301_files/EECE%20301%20Note%20Set%2014%20Fourier%20Transform.pdf)
+- [EECE 301 Signals & Systems (archived)](https://web.archive.org/web/20211130082353/http://www.ws.binghamton.edu/fowler/fowler%20personal%20page/EE301_files/EECE%20301%20Note%20Set%2014%20Fourier%20Transform.pdf)
 - [Discrete-Time Signals and Systems](https://web.eecs.umich.edu/~fessler/course/451/l/pdf/c2.pdf)
 - [Signals and Systems 2nd](https://electronicsbookcafe.files.wordpress.com/2015/08/signals-and-systems-2nd-edition-schaums-outline-series-hwei-hsu.pdf)
 - [Lecture Notes METU](https://users.metu.edu.tr/kamisli/lecture_notes/ee301_lectures.pdf)
 - [Discrete-Time Signals and Systems](https://www.pearsonhighered.com/assets/samplechapter/0/1/3/1/0131988425.pdf)
 - [Signals and Systems with MATLAB](http://fmipa.umri.ac.id/wp-content/uploads/2016/03/Steven-T.-Karris-Signals-and-systems-with-matlab-applications.9780970951168.27593.pdf)
-- [A Mathematical Introduction to Signals and Systems](https://mast.queensu.ca/~bahman/volume1.pdf)
+- [A Mathematical Introduction to Signals and Systems (archived)](https://web.archive.org/web/20210507075620/https://mast.queensu.ca/~bahman/volume1.pdf)
 - [Introduction to Communication Systems](https://www.ece.ucsb.edu/wcsl/Publications/intro_comm_systems_madhow_jan2014b.pdf)
 - [Foundations of Signal Processing](http://www.fourierandwavelets.org/FSP_v1.1_2014.pdf)
 - [Systems and their Properties](http://maxim.ece.illinois.edu/teaching/fall08/lec3.pdf)
@@ -51,7 +51,6 @@
   
   ### Materials
 - [Signaux & Systemes](http://ressource.electron.free.fr/bts/cours/SigsyPoly.pdf)
-- [Systèmes Linéaires et Signaux](https://cours.espci.fr/site.php?id=89&amp;fileid=1177)
 - [Modélisation et Analyse des Systèmes](http://www.montefiore.ulg.ac.be/systems/SYST002/syst002-syllabus.pdf)
 </details>
 
@@ -74,7 +73,7 @@
 - [Laboratorio di Sistemi e Segnali](https://www.roma1.infn.it/~vignatim/didattica/LabSisSeg18.php)
 - [AVVISI](https://home.deib.polimi.it/bellini/fond_segnali_trasm/fond_segnali_trasm.html)
 - [Teoria dei Sistemi](http://cse.lab.imtlucca.it/~bemporad/teaching/tds00/pdf/slides.pdf)
-- [Appunti di Teoria dei Segnali](http://users.libero.it/sandry/teoria.pdf)
+- [Appunti di Teoria dei Segnali (archived)](https://web.archive.org/web/20190713200008/http://users.libero.it:80/sandry/teoria.pdf)
 </details>
 
 <details>
@@ -84,7 +83,7 @@
 - [Introdução aos Sinais e Sistemas](http://www.univasf.edu.br/~edmar.nascimento/analise/analise_aula03.pdf)
 - [Sistemas e Sinais](http://www.ece.ufrgs.br/~eng04006/apostilas/area1.pdf)
 - [Princípios de Comunicação: Sinais e Sistemas](https://www.feis.unesp.br/Home/departamentos/engenhariaeletrica/optoeletronica/sinais_e_sistemas.pdf)
-- [SS0910](http://users.isr.ist.utl.pt/~jsm/teaching/ss/SS-0910.htm)
+- [SS0910 (archived)](https://web.archive.org/web/20210311194021/http://users.isr.ist.utl.pt/~jsm/teaching/ss/SS-0910.htm)
 - [Introdução aos Sinais e Sistemas](https://wiki.sj.ifsc.edu.br/wiki/images/2/25/SinaiSistemas.pdf)
 - [Análise de Sinais](https://www.novaims.unl.pt/vlobo/escola_naval/AnaliseSinais/AnaliseSinais1_2.pdf)
 - [Sinais e Sistemas Discretos](http://www.l2f.inesc-id.pt/~lco/psa0203/pdf/ssd_cop.pdf)

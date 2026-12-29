@@ -53,7 +53,7 @@
   <summary>German</summary>
   
   ### Materials
-- [Rechnerarchitektur](https://www.tu-chemnitz.de/informatik/friz/Grundl-Inf/Rechnerarchitektur/Vorlesung/vorlesung_1.pdf)
+- [Rechnerarchitektur (archived)](https://web.archive.org/web/20240421212057/https://www.tu-chemnitz.de/informatik/friz/Grundl-Inf/Rechnerarchitektur/Vorlesung/vorlesung_1.pdf)
 - [Rechnerarchitektur mit Simulator](https://wiki.zum.de/wiki/Rechnerarchitektur_mit_Simulator_JOHNNY)
 - [Grundlagen der Rechnerarchitektur](https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.050/vorlesungen/wise1415/gdra/GdRA-falk-WS1415-6-Rechnerarchitektur.pdf)
 </details>

@@ -28,10 +28,10 @@
 - [Information Theory of Decisions and Actions](http://www.cs.huji.ac.il/labs/learning/Papers/IT-PAC.pdf)
 - [Introduction to Information Theory](https://www.complexityexplorer.org/courses/55-introduction-to-information-theory/)
 - [Elements of Information Theory](http://www.cs-114.org/wp-content/uploads/2015/01/Elements_of_Information_Theory_Elements.pdf)
-- [Deep Learning and Information Theory](https://infotheory.ece.uw.edu/isit_tutorial_2018.html)
+- [Deep Learning and Information Theory (archived)](https://web.archive.org/web/20240225160116/https://infotheory.ece.uw.edu/isit_tutorial_2018.html)
 - [Elements of Information Theory 2nd Ed](http://staff.ustc.edu.cn/~cgong821/Wiley.Interscience.Elements.of.Information.Theory.Jul.2006.eBook-DDU.pdf)
 - [A First Course in Information Theory](http://iest2.ie.cuhk.edu.hk/~whyeung/post/draft7.pdf)
-- [A Mathematical Theory of Communication](http://math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf)
+- [A Mathematical Theory of Communication (archived)](https://web.archive.org/web/20210805003334/https://math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf)
 - [An Introduction to Information Theory and Applications](http://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/diuf.unifr.ch/tcs/courses/it04-05/script/information-theory.pdf)
 - [Coding and Information Theory](http://www.sns.ias.edu/pitp2/2012files/Hamming_CHs1-3.pdf)
 - [Entropy (Information Theory)](http://www.basicknowledge101.com/pdf/km/Entropy%20%28information%20theory%29.pdf)
@@ -59,7 +59,6 @@
   ### Materials
 - [Introduction à la Théorie de L'Information](https://www.rocq.inria.fr/secret/Nicolas.Sendrier/thinfo.pdf)
 - [Théorie de L'Information](https://members.loria.fr/MMinier/static/images/Th_Info.pdf)
-- [Théorie de l’information](http://benhur.teluq.ca/SPIP/inf6460/spip.php?article110)
 - [Théories et théorie de l’information](https://interstices.info/theories-et-theorie-de-linformation/)
 - [Théorie de L'Information et Applications](http://dev.ipol.im/~morel/TraitementSignal.pdf)
 - [Théorie de L'Information et du Codage](http://www.montefiore.ulg.ac.be/~lwh/Info/info-notes03.pdf)
@@ -81,7 +80,7 @@
 - [Teoria Dell'Informazione](https://www.sci.unich.it/~acciaro/librocb.pdf)
 - [Teoria Dell'Informazione e Della Transmissione](https://homes.di.unimi.it/~cesabian/tinfo/)
 - [Teoria Dell'Informazione e Codici](http://scienze-como.uninsubria.it/previtali/Bellini-TeoriaInfoCodiciNote.pdf)
-- [Dispensa di Teoria Dell'Informazione](http://www.simionato.org/assets/dispensa_TI.pdf)
+- [Dispensa di Teoria Dell'Informazione (archived)](https://web.archive.org/web/20241009010356/https://simionato.org/assets/dispensa_TI.pdf)
 - [Elementi di Teoria Dell'Informazione](http://www.uniroma2.it/didattica/WmIR/deposito/infth.pdf)
 - [La Codifica Dell'Informazione](http://www.di.unito.it/~patti/teaching/CodificaInfo1-0405.pdf)
 </details>
@@ -90,8 +89,7 @@
   <summary>Portuguese</summary>
   
   ### Materials
-- [Teoria da Informação: Codificação de Fonte](http://users.isr.ist.utl.pt/~vab/FTELE/cap1.pdf)
-- [Introdução à Teoria da Informação](http://sisne.org/Disciplinas/Grad/ProbEstat1/aula%2018.pdf)
+- [Teoria da Informação: Codificação de Fonte (archived)](https://web.archive.org/web/20180328231449/http://users.isr.ist.utl.pt:80/~vab/FTELE/cap1.pdf)
 - [Aplicações da Teoria da Informação à Neurociência](http://www.scielo.br/pdf/rbef/v41n2/1806-9126-RBEF-41-2-e20180197.pdf)
 - [Elementos de Teoria da Informação](http://www.lx.it.pt/~mtf/teoria_informacao.pdf)
 </details>
@@ -112,7 +110,7 @@
   ### Materials
 - [Teoría de la Información](https://www.ecured.cu/Teor%C3%ADa_de_la_informaci%C3%B3n)
 - [Teoría de la Información de Claude E. Shannon](http://dia.austral.edu.ar/Teor%C3%ADa_de_la_informaci%C3%B3n_de_Claude_E._Shannon)
-- [Teoría de la Información](https://cs.uns.edu.ar/~ldm/mypage/data/ss/info/teoria_de_la_informacion2.pdf)
+- [Teoría de la Información (archived)](https://web.archive.org/web/20220119213004/https://cs.uns.edu.ar/~ldm/mypage/data/ss/info/teoria_de_la_informacion2.pdf)
 - [Fuentes de Información](http://www.exa.unicen.edu.ar/catedras/teoinfo/files/2016/ti3_2016.pdf)
 - [Teoría de la Información y Codificación](http://www.investigo.biblioteca.uvigo.es/xmlui/bitstream/handle/11093/188/mybook.pdf)
 </details>

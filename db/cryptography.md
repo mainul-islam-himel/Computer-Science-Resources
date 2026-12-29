@@ -44,18 +44,17 @@
 - [Intro to Crypto](https://gpgtools.tenderapp.com/kb/how-to/introduction-to-cryptography)
 - [CryptoTutorial](https://www.cs.auckland.ac.nz/~pgut001/tutorial/)
 - [Herong Yang](http://www.herongyang.com/Cryptography/)
-- [Java Cryptography](http://tutorials.jenkov.com/java-cryptography/index.html)
+- [Java Cryptography (archived)](https://web.archive.org/web/20210515211554/http://tutorials.jenkov.com/java-cryptography/index.html)
 - [Book Introduction to Crypto](https://www.mathematik.uni-kl.de/~ederc/download/Cryptography.pdf)
 - [Another Book Intro](https://www.cs.unibo.it/babaoglu/courses/security/resources/documents/intro-to-crypto.pdf)
 - [Graduate Course](https://crypto.stanford.edu/~dabo/cryptobook/draft_0_2.pdf)
 - [Cryptography and Data Security](https://faculty.nps.edu/dedennin/publications/Denning-CryptographyDataSecurity.pdf)
 - [Fundamentals of Cryptography](http://www.ccs.neu.edu/home/noubir/Courses/CSU610/S06/cryptography.pdf)
-- [Lecture 5](http://www.cse.psu.edu/~trj1/cse497b-s07/slides/cse497b-lecture-5-cryptography.pdf)
+- [Lecture 5 (archived)](https://web.archive.org/web/20210924211543/http://www.cse.psu.edu/~trj1/cse497b-s07/slides/cse497b-lecture-5-cryptography.pdf)
 - [A Course in Cryptography](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf)
 - [Lecture Notes](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
 - [Lecture 8](https://crypto.stanford.edu/cs155old/cs155-spring03/lecture8.pdf)
 - [Crypto Presentation](https://www.itu.int/en/ITU-D/Cybersecurity/Documents/01-Introduction%20to%20Cryptography.pdf)
-- [Cryptography for Beginners](https://www.youtube.com/watch?v=cqgtdkURzTE)
 - [Crash Course](https://www.youtube.com/watch?v=jhXCTbFnK8o)
 - [Introduction by Christof Paar](https://www.youtube.com/watch?v=2aHkqB2-46k&amp;list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy)
 - [MIT 6.046J](https://www.youtube.com/watch?v=2P-yW7LQr08&amp;list=PLUl4u3cNGP6317WaSNfmCvGym2ucw3oGp)
@@ -76,7 +75,6 @@
 - [Intro à la Cryptographie](https://www.irisa.fr/prive/sgambs/intro.pdf)
 - [La Cryptographie Militaire](https://www.petitcolas.net/kerckhoffs/la_cryptographie_militaire_i.htm)
 - [Les Techniques de Cryptographie](https://www.apprendre-en-ligne.net/crypto/bibliotheque/PDF/florin.pdf)
-- [Cryptographie et Sécurité](http://www.montefiore.ulg.ac.be/~dumont/pdf/crypto.pdf)
 - [Initiation](https://www.di.ens.fr/~ferradi/cours.pdf)
 - [Cryptographie Paris 13](https://www.math.univ-paris13.fr/~boyer/enseignement/PolyCrypto2010.pdf)
 - [Cryptographie](http://exo7.emath.fr/cours/ch_crypto.pdf)
@@ -88,9 +86,8 @@
   ### Materials
 - [Kryptowissen](https://www.kryptowissen.de/kryptographie.html)
 - [Krypto](http://www.ph-ludwigsburg.de/wp/kuntze/thstlk/krypto.htm)
-- [Krytographie I](http://www.cits.rub.de/imperia/md/content/may/paper/krypto_i.pdf)
+- [Krytographie I (archived)](https://web.archive.org/web/20160309150218/http://www.cits.rub.de:80/imperia/md/content/may/paper/krypto_i.pdf)
 - [Einführung in die Kryptographie](https://www.marchfelderbank.at/m040/internet/downloads/internet_banking/introtocrypto.pdf)
-- [Grundlagen der Kryptographie](https://people.ee.ethz.ch/~plattner/Kursunterlagen/SEC/Grundlagen.pdf)
 - [Angewandte Kryptographie](http://www.hs-weingarten.de/~ertel/kryptobuch/kryptobuch-ertel-folien.pdf)
 - [Kryptologie](https://www.tinohempel.de/info/info/kryptografie/download/krypto.pdf)
 </details>
@@ -99,12 +96,12 @@
   <summary>Italian</summary>
   
   ### Materials
-- [Crittografia e Privacy](http://www.di-srv.unisa.it/~ads/corso-security/www/CORSO-9900/crittografiaclassica/www.apogeonline.com/catalogo/allegati/483/doc/algoritmi/homepgp.htm#menu)
+- [Crittografia e Privacy (archived)](https://web.archive.org/web/20210805122345/http://www.di-srv.unisa.it/~ads/corso-security/www/CORSO-9900/crittografiaclassica/www.apogeonline.com/catalogo/allegati/483/doc/algoritmi/homepgp.htm)
 - [La Crittografia](http://www.introni.it/crittografia.html)
 - [Elementi di Crittografia](http://www.di.uniba.it/~reti/dispense/Crittografia.pdf)
 - [Manuale di Crittografia](https://www.hoepli.it/editore/hoepli_file/download_pub/978-88-203-6690-2_Complementi.pdf)
 - [Sicurezza delle Informazioni](http://www.uniroma2.it/didattica/infsti/deposito/lez_22_apr09.pdf)
-- [Crittografia e diritto](http://www.ziccardi.org/docs/crittografia.pdf)
+- [Crittografia e diritto (archived)](https://web.archive.org/web/20201030033951/http://www.ziccardi.org/docs/crittografia.pdf)
 </details>
 
 <details>
@@ -112,7 +109,7 @@
   
   ### Materials
 - [Aldeia Numa Boa](https://web.archive.org/web/20161101153020/http://www.numaboa.com.br/criptografia/)
-- [Criptologia Divertida](http://www.mat.ufpb.br/bienalsbm/arquivos/Oficinas/PedroMalagutti-TemasInterdisciplinares/Aprendendo_Criptologia_de_Forma_Divertida_Final.pdf)
+- [Criptologia Divertida (archived)](https://web.archive.org/web/20210110130722/http://www.mat.ufpb.br/bienalsbm/arquivos/Oficinas/PedroMalagutti-TemasInterdisciplinares/Aprendendo_Criptologia_de_Forma_Divertida_Final.pdf)
 - [Criptografia, Segurança de Dados e Privacidade](https://www.cos.ufrj.br/uploadfile/1364224388.pdf)
 - [Apostila Criptografia](http://www.obmep.org.br/docs/apostila7.pdf)
 - [Criptografia e Matemática](http://repositorio.ul.pt/bitstream/10451/3647/1/ulfc055857_tm_Victor_Fiarresga.pdf)
@@ -137,7 +134,7 @@
 - [Ecured, Criptografía](https://www.ecured.cu/Criptograf%C3%ADa)
 - [Criptografía Para Principiantes](http://www.math.com.mx/criptografia.html)
 - [Breve historia de la criptografía](https://www.eldiario.es/turing/criptografia/Breve-historia-criptografia_0_261773822.html)
-- [Criptografía Qué es](http://www.neuquen.gov.ar/seguridadinformatica/pdf/Criptografia,%20que%20es,%20usos%20y%20beneficios%20-%20Claudia%20Rozas.pdf)
+- [Criptografía Qué es (archived)](https://web.archive.org/web/20190214162919/http://www.neuquen.gov.ar/seguridadinformatica/pdf/Criptografia,%20que%20es,%20usos%20y%20beneficios%20-%20Claudia%20Rozas.pdf)
 - [Criptografía de Clave Secreta](http://digital.csic.es/bitstream/10261/24545/1/Flujo_1.pdf)
 - [Criptografía para Principiantes](http://spi1.nisu.org/recop/www.seguridata.com/pdf/cbasica.pdf)
 - [Criptografía y Seguridad](http://www.grc.upv.es/biblioteca/cripto.pdf)

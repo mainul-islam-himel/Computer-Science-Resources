@@ -13,16 +13,16 @@
 - [Tutorialspoint](https://www.tutorialspoint.com/computer_security/)
 - [Dan Boneh's Publications](http://crypto.stanford.edu/~dabo/pubs/pubsbytopic.html)
 - [Outline of Computer Security](https://en.wikipedia.org/wiki/Outline_of_computer_security)
-- [What is Computer Security](http://www.cse.psu.edu/~trj1/cse544-s10/papers/gasser_ch1-2.pdf)
+- [What is Computer Security (archived)](https://web.archive.org/web/20210609134125/http://www.cse.psu.edu/~trj1/cse544-s10/papers/gasser_ch1-2.pdf)
 - [Foundations of Computer Security](https://www.mobt3ath.com/uplode/book/book-26247.pdf)
-- [Intro to Comp Security](https://its.ucsc.edu/security/training/docs/intro.pdf)
+- [Intro to Comp Security (archived)](https://web.archive.org/web/20210414233218/https://its.ucsc.edu/security/training/docs/intro.pdf)
 - [Overview of Computer Security](https://arxiv.org/pdf/cs/0110043.pdf)
 - [Computer Security NIST](https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-12.pdf)
 - [Threats and Attacks](http://web.cse.ohio-state.edu/~champion.17/4471/4471_lecture_2.pdf)
 - [CSE 484: Computer Security](https://courses.cs.washington.edu/courses/cse484/08wi/lectures/index.html)
 - [Security and Privacy](https://crysp.uwaterloo.ca/courses/cs489/F07-lectures/lecture01.pdf)
 - [Computer Security at Nuclear Facilities](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1527_web.pdf)
-- [Intro to Comp Sec](http://www.ra.cs.uni-tuebingen.de/lehre/ss11/introsec/06-access.pdf)
+- [Intro to Comp Sec (archived)](https://web.archive.org/web/20210506225007/https://www.ra.cs.uni-tuebingen.de/lehre/ss11/introsec/06-access.pdf)
 - [Cyber Security for Dummies](https://d3alc7xa4w7z55.cloudfront.net/static/upload/protected/201/0114/2015-osspaloalto1-cybersecurity-for-dummies.pdf)
 - [Cyber Security Issues and Challenges](https://fas.org/sgp/crs/misc/R43831.pdf)
 - [Importante of Cyber Security](https://pdfs.semanticscholar.org/5cfb/7a5bd2e6c181e8a69ebd49b1dadb795f493b.pdf)
@@ -34,7 +34,7 @@
 - [MIT 6.858](https://www.youtube.com/watch?v=GqmQg-cszw4&amp;list=PLUl4u3cNGP62K2DjQLRxDNRi0z2IRWnNh)
 - [Intro to CompSec Course](https://www.youtube.com/watch?v=zBFB34YGK1U&amp;list=PLaShtuU3FA75uYnfiAASPZID1wFCHAFve)
 - [Null Byte](https://www.youtube.com/channel/UCgTNupxATBfWmfehv21ym-g/playlists)
-- [Information Technology Security Handbook](https://www.infodev.org/infodev-files/resource/InfodevDocuments_18.pdf)
+- [Information Technology Security Handbook (archived)](https://web.archive.org/web/20220120185033/https://www.infodev.org/infodev-files/resource/InfodevDocuments_18.pdf)
 - [Info Security Handbook](https://www.nisc.go.jp/security-site/campaign/files/aj-sec/handbook-all_eng.pdf)
 - [Penetration Testing Bootcamp](https://www.youtube.com/playlist?list=PLBf0hzazHTGOepimcP15eS6Y-aR4m6ql3)
 - [Basic Penetration Testing](https://www.youtube.com/watch?v=xl2Xx5YOKcI)
@@ -76,7 +76,7 @@
 - [Introdução à Segurança](http://www.ic.unicamp.br/~cmbm/MC001/aularedes2-seguranca.pdf)
 - [Guerra da Informação](https://run.unl.pt/bitstream/10362/14300/1/Dissertacao_OMilitao_35664.pdf)
 - [Técnicas de Segurança da Informação](http://www.segurancalegal.com/wp-content/uploads/2017/09/T%C3%A9cnicas-de-Seguran%C3%A7a-da-Informa%C3%A7%C3%A3o-da-Teoria-%C3%A0-Pr%C3%A1tica.pdf)
-- [Segurança da Informação](http://www.teleco.com.br/promon/pbtr/Seguranca_4WEB.pdf)
+- [Segurança da Informação (archived)](https://web.archive.org/web/20241125171434/https://www.teleco.com.br/promon/pbtr/Seguranca_4WEB.pdf)
 - [Fundamentos de Segurança da Informação](https://www.cert.br/docs/palestras/certbr-egi2014.pdf)
 </details>
 
@@ -91,7 +91,6 @@
   <summary>Spanish</summary>
   
   ### Materials
-- [El desafío de la Seguridad Cibernética](https://assets.kpmg.com/content/dam/kpmg/ar/pdf/ICA/pub-local/el-desafio-de-la-seguridad-cibernetica.pdf)
 - [Seguridad en Informática](http://www.bib.uia.mx/tesis/pdf/014663/014663.pdf)
 - [Introducción a la Seguridad Informática](https://www.um.es/docencia/barzana/GESESI/GESESI-Introduccion-a-la-seguridad.pdf)
 - [Seguridad Informática](http://campus.usal.es/~derinfo/Activ/Jorn02/Pon2002/LARyALSL.pdf)

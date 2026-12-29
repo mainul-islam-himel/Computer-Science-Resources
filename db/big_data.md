@@ -21,12 +21,11 @@
 - [Hadoop Tutorial](https://www.tutorialspoint.com/hadoop/index.htm)
 - [Edureka](https://www.edureka.co/blog/big-data-tutorial)
 - [Intellipaat](https://intellipaat.com/blog/big-data-tutorial-for-beginners/)
-- [Javatpoint](https://www.javatpoint.com/what-is-big-data)
+- [Tpoint Tech (formerly Javatpoint)](https://www.tpointtech.com/what-is-big-data)
 - [Digital Ocean](https://www.digitalocean.com/community/tags/big-data?type=tutorials)
 - [SNIA](https://www.snia.org/education/tutorials/bigdata)
 - [i2tutorials](https://www.i2tutorials.com/big-data-tutorials/)
 - [Big Data Too Big to Ignore](https://people.cs.kuleuven.be/~joost.vennekens/DN/bigdata.pdf)
-- [Big Data Analytics](https://pdfs.semanticscholar.org/d392/0f02dbb15da19b04d782fc0546ef113e0bf7.pdf)
 - [Big Data Challenge](http://www.dbjournal.ro/archive/13/13_4.pdf)
 - [Big Data Fujitsu](https://www.fujitsu.com/rs/Images/WhiteBookofBigData.pdf)
 - [Data Mining and Big Data](http://hepd.pnpi.spb.ru/CSD/CSDPublications/LNCS9714.pdf)
@@ -35,7 +34,7 @@
 - [Basic Concepts of Big Data](http://luthuli.cs.uiuc.edu/~daf/courses/CS-199-BD/Slides/intro-bigdata.pdf)
 - [Anatomy of Big Data Computing](https://arxiv.org/pdf/1509.01331.pdf)
 - [Big Data in Big Companies](https://docs.media.bitpipe.com/io_10x/io_102267/item_725049/Big-Data-in-Big-Companies.pdf)
-- [Tutorialseye](https://tutorialseye.com/hadoop-tutorial)
+- [Tutorialseye (archived)](https://web.archive.org/web/20211024081110/https://tutorialseye.com/hadoop-tutorial)
 - [Hadoop The Definitive Guide](https://piazza-resources.s3.amazonaws.com/ist3pwd6k8p5t/iu5gqbsh8re6mj/OReilly.Hadoop.The.Definitive.Guide.4th.Edition.2015.pdf)
 - [Intro to Hadoop](https://www.snia.org/sites/default/education/tutorials/2013/fall/BigData/SergeBazhievsky_Introduction_to_Hadoop_MapReduce_v2.pdf)
 - [Hadoop/MapReduce](https://www.cs.colorado.edu/~kena/classes/5448/s11/presentations/hadoop.pdf)
@@ -59,7 +58,7 @@
 - [Piloter](https://www.piloter.org/business-intelligence/big-data-definition.htm)
 - [SAS & Hadoop](https://www.sas.com/content/dam/SAS/bp_fr/doc/whitepaper1/ebook-hadoop-big-data-analytics.pdf)
 - [Outils Hadoop pour le Big Data](https://perso.univ-rennes1.fr/pierre.nerzic/Hadoop/poly.pdf)
-- [Applications du Big Data](http://www.economistesquebecois.com/files/documents/ft/f2/technologie-m-thode-et-applications-du-big-data-v3-ml.pdf)
+- [Applications du Big Data (archived)](https://web.archive.org/web/20220117195608/https://economistesquebecois.com/files/documents/ft/f2/technologie-m-thode-et-applications-du-big-data-v3-ml.pdf)
 - [Le Concept Big Data](https://www.institutdesactuaires.com/global/gene/link.php?doc_id=1147&amp;fg=1)
 - [Big Data Open Source](http://fermigier.com/assets/pdf/bigdata-opensource.pdf)
 </details>
@@ -69,7 +68,7 @@
   
   ### Materials
 - [SoftSelect](http://www.softselect.de/wissenspool/big-data)
-- [Big Data Management](https://www.dima.tu-berlin.de/fileadmin/fg131/Publikation/BDM_Studie/bigdatamanagement-short-DE-finalv099.pdf)
+- [Big Data Management (archived)](https://web.archive.org/web/20210410191524/https://www.dima.tu-berlin.de/fileadmin/fg131/Publikation/BDM_Studie/bigdatamanagement-short-DE-finalv099.pdf)
 </details>
 
 <details>

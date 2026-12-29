@@ -7,7 +7,7 @@
 - [Wikipedia](https://en.wikipedia.org/wiki/Quantum_computing)
 - [IBM Quantum Computing](https://www.research.ibm.com/ibm-q/learn/what-is-quantum-computing/)
 - [Quantum supremacy using a programmable superconducting processor](https://www.nature.com/articles/s41586-019-1666-5)
-- [D-Wave Systems](https://www.dwavesys.com/quantum-computing)
+- [D-Wave Systems (archived)](https://web.archive.org/web/20210502114645/https://www.dwavesys.com/quantum-computing)
 - [Quantum Computing 101](https://uwaterloo.ca/institute-for-quantum-computing/quantum-computing-101)
 - [Wired Guide](https://www.wired.com/story/wired-guide-to-quantum-computing/)
 - [Ars Technica](https://arstechnica.com/science/2010/01/a-tale-of-two-qubits-how-quantum-computers-work/)
@@ -26,7 +26,6 @@
 - [Basics and Concepts](https://web.cecs.pdx.edu/~mperkows/CLASS_FUTURE/NEW_MATERIALS_2011/lukac_perkowski_book_introduction_and_quantum_mechanics.pdf)
 - [Anuj Dawar](https://www.cl.cam.ac.uk/teaching/0910/QuantComp/notes.pdf)
 - [Quantum Algorithms](https://people.eecs.berkeley.edu/~vazirani/algorithms/chap10.pdf)
-- [What is Quantum Computation](https://www.ic.unicamp.br/~rocha/sci/qc/src/WhatIsQuantumComputing.pdf)
 - [Peter Shor](http://www-math.mit.edu/~shor/papers/ICM.pdf)
 - [A Course in Quantum Computing](http://lapastillaroja.net/wp-content/uploads/2016/09/Intro_to_QC_Vol_1_Loceff.pdf)
 - [Quantum Computing with Molecules](http://cba.mit.edu/docs/papers/98.06.sciqc.pdf)
@@ -39,7 +38,7 @@
 - [Quantum Models](https://www.iitis.pl/~miszczak/files/papers/miszczak11models.pdf)
 - [Physical Implementation of Quantum Computing](https://www-users.cs.york.ac.uk/schmuel/book/quantum.pdf)
 - [Intro to Quantum Computing](https://cerfacs.fr/wp-content/uploads/2018/09/CSG_Suau-final_report.pdf)
-- [From Monte Carlo to Quantum Computation](https://www.uni-kl.de/AG-Heinrich/procsalz.pdf)
+- [From Monte Carlo to Quantum Computation (archived)](https://web.archive.org/web/20200709234432/https://www.uni-kl.de/AG-Heinrich/procsalz.pdf)
 - [Quantum Information Processing](https://permalink.lanl.gov/object/tr?what=info:lanl-repo/lareport/LA-UR-02-3216)
 - [Quantum Computing for Computer Scientists](https://www.microsoft.com/en-us/research/uploads/prod/2018/05/40655.compressed.pdf)
 - [Quantum Experiments at Space Scale](https://en.wikipedia.org/wiki/Quantum_Experiments_at_Space_Scale)
@@ -75,7 +74,7 @@
   
   ### Materials
 - [Prof. Dr. Erich Grädel](https://logic.rwth-aachen.de/Teaching/QC-SS15/index.html.de)
-- [Quantencomputing und andere Quantentechnologien](https://digitaleweltmagazin.de/en/2018/07/25/quantencomputing-und-andere-quantentechnologien/)
+- [Quantencomputing und andere Quantentechnologien (archived)](https://web.archive.org/web/20210427070416/https://digitaleweltmagazin.de/en/2018/07/25/quantencomputing-und-andere-quantentechnologien/)
 - [QC Teaching](https://www.cond-mat.de/teaching/QC/)
 - [Lib Quantum](http://www.libquantum.de/files/libquantum.pdf)
 - [Rupert Hölzl](https://hoelzl.fr/Hoelzl%20-%20Quantencomputer.pdf)
@@ -95,7 +94,6 @@
 - [Computer e Simulazioni Quantistici](https://amslaurea.unibo.it/7707/1/Mariano_Antonio_Lorenzo_Computer_e_simulazioni_quantistici.pdf)
 - [Introduzione ai Calcolatori Quantistici](http://guidovicino.com/writes/quantumcomputing.pdf)
 - [Computer Quantistici](http://mondodigitale.aicanet.net/2013-4/articoli/01_Computer_Quantistici.pdf)
-- [Dal Gatto di Schrödinger al Quantum Computing](http://spin2.fisica.unina.it/attachments/article/93/Presentazione%20Chiarello%20ASL%20Napoli.pdf)
 </details>
 
 <details>
@@ -105,8 +103,8 @@
 - [Introdução à Computação Quântica](http://www.ic.unicamp.br/~ducatte/mo401/1s2010/T2/096389-t2.pdf)
 - [Computação e Informação Quântica](http://www.cbpf.br/~qbitrmn/didaticos/cqiq.pdf)
 - [Computação Quântica, Desafios para o Século XXI](http://professor.ufrgs.br/fernando-haas/files/computacao_quantica.pdf)
-- [O que é Computação Quântica](http://profs.if.uff.br/ernesto/wiki/lib/exe/fetch.php?media=cq_vr_2013_slides_p.pdf)
-- [Fundamentos Físicos e Perspectivas](http://repositorio.ufla.br/bitstream/1/9369/1/MONOGRAFIA_Computa%C3%A7%C3%A3o_qu%C3%A2ntica_fundamentos_f%C3%ADsicos_e_%20perspectivas.pdf)
+- [O que é Computação Quântica (archived)](https://web.archive.org/web/20210413183359/http://profs.if.uff.br/ernesto/wiki/lib/exe/fetch.php?media=cq_vr_2013_slides_p.pdf)
+- [Fundamentos Físicos e Perspectivas (archived)](https://web.archive.org/web/20171031095618/http://repositorio.ufla.br:80/bitstream/1/9369/1/MONOGRAFIA_Computa%C3%A7%C3%A3o_qu%C3%A2ntica_fundamentos_f%C3%ADsicos_e_%20perspectivas.pdf)
 - [Complexidade e Algoritmos](https://linux.ime.usp.br/~cef/mac499-04/monografias/cardonha/quantum.pdf)
 - [Computação Quântica: Estado da Arte](http://www.inf.ufsc.br/~j.barreto/trabaluno/TCBrunoTulio.pdf)
 - [Mecânica Quântica à Computação Quântica](http://algol.fis.uc.pt/forum/apoio/Conferencias/MQuantica.pdf)
@@ -124,7 +122,7 @@
   ### Materials
 - [Fundamentals](http://theor.jinr.ru/~diastp/april06/lectures/gerdt/gerdt.pdf)
 - [Quantum Calculations](http://booksshare.net/books/physics/stin-e/2000/files/kvantovievichesleniya2000.pdf)
-- [Classic and Quantum Calculations](http://www.pseudology.org/science/ClassicalQuantVychislenia2.pdf)
+- [Classic and Quantum Calculations (archived)](https://web.archive.org/web/20211016151132/https://pseudology.org/science/ClassicalQuantVychislenia2.pdf)
 </details>
 
 <details>

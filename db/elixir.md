@@ -29,7 +29,6 @@
 - [Elixir Cheatsheet](https://devhints.io/elixir)
 - [Awesome Elixir](https://github.com/h4cc/awesome-elixir)
 - [Meta-programming in Elixir](https://elixir-lang.readthedocs.io/en/latest/meta/)
-- [Why Elixir Matters](https://www.youtube.com/watch?v=cWAHpvkh8Vs)
 - [Elixir in One Video](https://www.youtube.com/watch?v=pBNOavRoNL0)
 - [Elixir Video Series](https://www.youtube.com/watch?v=R8CeZazrDHo&amp;list=PLJbE2Yu2zumAgKjSPyFtvYjP5LqgzafQq)
 - [Elixir](https://github.com/ohashijr/elixir)
@@ -46,7 +45,7 @@
   <summary>Portuguese</summary>
   
   ### Materials
-- [Elixir – aprendendo uma linguagem funcional](https://www.lambda3.com.br/2016/06/elixir-aprendendo-uma-linguagem-funcional/)
+- [Elixir – aprendendo uma linguagem funcional (archived)](https://web.archive.org/web/20211016180228/https://www.lambda3.com.br/2016/06/elixir-aprendendo-uma-linguagem-funcional/)
 - [ELIXIR: uma linguagem de programação brasileira](http://www.each.usp.br/petsi/jornal/?p=2459)
 - [O Case da Plataformatec com o Elixir](https://qconsp.com/sp2018/system/files/presentation-slides/qcon_sp_2018_-_hugo_barauna_-_plataformatec.pdf)
 - [Elixir 1.0 + Phoenix Framework](http://www.akitaonrails.com/2015/06/02/primeiros-passos-elixir-1-0-phoenix-framework-0-13)

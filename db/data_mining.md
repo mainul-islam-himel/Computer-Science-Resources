@@ -11,7 +11,7 @@
 - [Data Mining & Machine Learning](http://www.statgraphics.com/data-mining)
 - [Tutorialspoint](https://www.tutorialspoint.com/data_mining/index.htm)
 - [Springer](https://link.springer.com/search?query=&amp;search-within=Journal&amp;facet-journal-id=10618&amp;package=openaccessarticles)
-- [Data Mining Map](https://www.saedsayad.com/data_mining_map.htm)
+- [Data Mining Map (archived)](https://web.archive.org/web/20210320145219/http://saedsayad.com/data_mining_map.htm)
 - [Edx](https://www.edx.org/learn/data-mining)
 - [Examples of Data Mining](https://en.wikipedia.org/wiki/Examples_of_data_mining)
 - [Guru99](https://www.guru99.com/data-mining-tutorial.html)
@@ -21,9 +21,8 @@
 - [Principles of Knowledge Discovery in Databases](https://webdocs.cs.ualberta.ca/~zaiane/courses/cmput690/)
 - [Geeks for Geeks](https://www.geeksforgeeks.org/python-for-data-science/)
 - [Tutorialride](https://www.tutorialride.com/data-mining/data-mining-tutorial.htm)
-- [Statistical Data Mining Tutorials](https://www.cs.cmu.edu/~./awm/tutorials/index.html)
+- [Statistical Data Mining Tutorials (archived)](https://web.archive.org/web/20210615064726/https://www.cs.cmu.edu/~./awm/tutorials/index.html)
 - [Michal Kosinski](https://www.michalkosinski.com/data-mining-tutorial)
-- [Data Mining Concepts and Techniques](http://myweb.sabanciuniv.edu/rdehkharghani/files/2016/02/The-Morgan-Kaufmann-Series-in-Data-Management-Systems-Jiawei-Han-Micheline-Kamber-Jian-Pei-Data-Mining.-Concepts-and-Techniques-3rd-Edition-Morgan-Kaufmann-2011.pdf)
 - [Chapter 1 Data Mining](http://infolab.stanford.edu/~ullman/mmds/ch1.pdf)
 - [Data Warehousing and Data Mining](https://www.dei.unipd.it/~capri/SI/MATERIALE/DWDM0405.pdf)
 - [A Data Mining Tutorial](https://maths-people.anu.edu.au/~steve/pdcn.pdf)
@@ -69,7 +68,6 @@
 - [Data Mining per l'analisi dei Dati](http://pages.di.unipi.it/ferrari/CORSI/SISD/Lezioni/SISD4.pdf)
 - [Analisi dei Dati ed Estrazione della Conoscenza](https://www.sci.unich.it/~amato/teaching/old/datamining08/lucidi/01-introduzione.pdf)
 - [Introduzione al Data Mining](http://bias.csr.unibo.it/golfarelli/DataMining/MaterialeDidattico/DMISI-Introduzione.pdf)
-- [Il Processo di KDD](http://www.ecostat.unical.it/Didattica/Statistica/didattica/Metodi%20Statistici%20per%20le%20Aziende%201/Il%20processo%20di%20KDD.pdf)
 </details>
 
 <details>
@@ -80,9 +78,8 @@
 - [O que é Data Mining](https://www.aquare.la/o-que-e-data-mining-mineracao-de-dados/)
 - [Conceitos e Técnicas sobre Data Mining](https://www.devmedia.com.br/conceitos-e-tecnicas-sobre-data-mining/19342)
 - [Técnicas de Mineração de Dados](https://www.ibm.com/developerworks/br/library/tecnicas-mineracao-de-dados/index.html)
-- [Mineração de Dados, A Evolução Natural da Informação](https://www.binapratica.com.br/data-mining)
+- [Mineração de Dados, A Evolução Natural da Informação (archived)](https://web.archive.org/web/20210414223303/https://www.binapratica.com.br/data-mining)
 - [Mineração de Dados e Subtemas](https://revistas.ufpr.br/atoz/article/view/41340/25332)
-- [Mineração de Dados](https://docente.ifrn.edu.br/ebertonmarinho/disciplinas/banco-de-dados-ii/auladatamining.pdf)
 - [Apresentação Data Mining](http://wiki.icmc.usp.br/images/b/b1/MD1_09.pdf)
 - [Mineração de Dados na Web](http://www.lac.inpe.br/~rafael.santos/Docs/WebMedia/2009/webmedia2009.pdf)
 </details>
@@ -92,7 +89,7 @@
   
   ### Materials
 - [Minería de Datos](https://www.sinnexus.com/business_intelligence/datamining.aspx)
-- [Qué es la minería de datos](https://www.tecnologias-informacion.com/mineria-de-datos.html)
+- [Qué es la minería de datos (archived)](https://web.archive.org/web/20210721201415/https://www.tecnologias-informacion.com/mineria-de-datos.html)
 - [Wikiversity](https://es.wikiversity.org/wiki/Miner%C3%ADa_de_datos#Introducci%C3%B3n)
 - [EcuRed](https://www.ecured.cu/Miner%C3%ADa_de_Datos)
 - [Técnicas de Análisis de Datos](http://matema.ujaen.es/jnavas/web_recursos/archivos/weka%20master%20recursos%20naturales/apuntesAD.pdf)

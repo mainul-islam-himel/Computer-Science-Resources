@@ -11,7 +11,7 @@
 - [Go Overview](https://blog.learngoprogramming.com/about-go-language-an-overview-f0bee143597c)
 - [Awesome Go](https://awesome-go.com/)
 - [Learning Go](https://miek.nl/downloads/2015/go.pdf)
-- [Go Bootcamp](http://www.golangbootcamp.com/book/frontmatter)
+- [Go Bootcamp (archived)](https://web.archive.org/web/20210616235951/http://www.golangbootcamp.com/book/frontmatter)
 - [Godoc](https://godoc.org/)
 - [Tutorialspoint](https://www.tutorialspoint.com/go/)
 - [Reddit](https://www.reddit.com/r/golang/)
@@ -38,13 +38,13 @@
 - [Edureka](https://www.edureka.co/blog/golang-tutorial/)
 - [Java to Go](https://yourbasic.org/golang/go-java-tutorial/)
 - [Guide to Go](https://www.calhoun.io/guide-to-go/)
-- [Javatpoint](https://www.javatpoint.com/go-tutorial)
+- [Tpoint Tech (formerly Javatpoint)](https://www.tpointtech.com/go-tutorial)
 - [Little Go Book](https://www.openmymind.net/assets/go/go.pdf)
-- [Programming in Go](http://www.iakovlev.org/zip/go.pdf)
+- [Programming in Go (archived)](https://web.archive.org/web/20220518065320/http://www.iakovlev.org/zip/go.pdf)
 - [Go for Python Programmers](https://media.readthedocs.org/pdf/golang-for-python-programmers/latest/golang-for-python-programmers.pdf)
 - [Evaluating the Go Language](https://ecs.victoria.ac.nz/foswiki/pub/Main/TechnicalReportSeries/ECSTR11-01.pdf)
 - [Another Go](https://web.stanford.edu/class/ee380/Abstracts/100428-pike-stanford.pdf)
-- [Introduction to Programming in Go](https://www.golang-book.com/public/pdf/gobook.0.pdf)
+- [Introduction to Programming in Go (archived)](https://web.archive.org/web/20211127075145/https://www.golang-book.com/public/pdf/gobook.0.pdf)
 - [Go Crash Course](https://www.youtube.com/watch?v=SqrbIlUwR0U)
 - [Go in One Video](https://www.youtube.com/watch?v=CF9S4QZuV30)
 - [Go Practical Basics](https://www.youtube.com/watch?v=G3PvTWRIhZA&amp;list=PLQVvvaa0QuDeF3hP0wQoSxpkqgRcgxMqX)
@@ -89,7 +89,7 @@
   
   ### Materials
 - [Golang Basics](https://tproger.ru/translations/golang-basics/)
-- [Golang-Book](http://golang-book.ru/)
+- [Golang-Book (archived)](https://web.archive.org/web/20210623110851/http://golang-book.ru/)
 - [Gobook](https://losst.ru/wp-content/uploads/2016/08/Vvedenie-v-programmirovanie-na-Go-Keleb-Doksi.pdf)
 </details>
 

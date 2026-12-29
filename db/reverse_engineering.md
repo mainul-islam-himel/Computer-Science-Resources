@@ -9,7 +9,7 @@
 - [RE Lecture](https://www.cs.tau.ac.il/~tromer/courses/infosec11/lecture9.pdf)
 - [Road to RE](https://medium.com/secjuice/the-road-to-reverse-engineering-malware-7c0bc1bda9d2)
 - [RE using Radare2](https://medium.com/@jacob16682/reverse-engineering-using-radare2-588775ea38d5)
-- [Reversing with IDA](https://jlospinoso.github.io/developing/software/software%20engineering/reverse%20engineering/assembly/2015/03/06/reversing-with-ida.html)
+- [Reversing with IDA (archived)](https://web.archive.org/web/20180721095852/https://jlospinoso.github.io/developing/software/software%20engineering/reverse%20engineering/assembly/2015/03/06/reversing-with-ida.html)
 - [Reversing a multi stage binary](https://0x00sec.org/t/tutorial-reversing-a-multi-stage-binary-step-by-step/2692)
 - [RE Instruments File Format](http://jamie-wong.com/post/reverse-engineering-instruments-file-format/)
 - [How to crack a Binary File](http://www.iwriteiam.nl/Ha_HTCABFF.html)
@@ -22,7 +22,7 @@
 - [RE Linux x86](http://repository.root-me.org/Reverse%20Engineering/x86/Unix/EN%20-%20Reverse%20engineering%20linux%20x86%20binaries.pdf)
 - [How to Learn RE](https://gynvael.coldwind.pl/?id=664)
 - [Secrets of RE](https://www.foo.be/cours/dess-20122013/b/Eldad_Eilam-Reversing__Secrets_of_Reverse_Engineering-Wiley(2005).pdf)
-- [x86 Assembly for RE](https://sensepost.com/blogstatic/2014/01/SensePost_crash_course_in_x86_assembly-.pdf)
+- [x86 Assembly for RE (archived)](https://web.archive.org/web/20210719155636/https://sensepost.com/blogstatic/2014/01/SensePost_crash_course_in_x86_assembly-.pdf)
 - [X86 Disassembly](https://en.wikibooks.org/wiki/X86_Disassembly)
 - [Radare2 Intro](https://sushant94.me/2015/05/31/Introduction_to_radare2/)
 - [A Journey into Radare2](https://www.megabeets.net/a-journey-into-radare-2-part-1/)
@@ -68,7 +68,6 @@
   
   ### Materials
 - [underc0de forum](https://underc0de.org/foro/ingenieria-inversa/)
-- [Fundamentos RE](http://www.joxeankoret.com/download/fundamentos_re.pdf)
 - [Ingeniería Inversa para Principiantes](https://yurichev.com/tmp/RE4B-ES.pdf)
 - [Introduccion Reversing](https://www.fwhibbit.es/introduccion-reversing-0x00-introduccion)
 </details>

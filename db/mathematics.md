@@ -7,7 +7,7 @@
 - [The Map of Mathematics](https://mathmap.quantamagazine.org/map/)
 - [Timeline of Mathematics](https://mathigon.org/timeline)
 - [Mathematics in Computer Science Curricula](https://www.cs.cmu.edu/~wing/publications/talk.pdf)
-- [MIT Math for Computer Science](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-spring-2015/readings/MIT6_042JS15_textbook.pdf)
+- [MIT Math for Computer Science (archived)](https://web.archive.org/web/20210630043216/https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-spring-2015/readings/MIT6_042JS15_textbook.pdf)
 - [Mathematics for Computer Science Book](https://www.iith.ac.in/~aravind/Files-DM/LLM-MFCS-2004.pdf)
 - [Real not Complex (Math Resources)](https://realnotcomplex.com/)
 - [Gentle Intro to Math for CS](http://web.ftvs.cuni.cz/hendl/metodologie/gentle-introduction-to-mathematics-for-computer.pdf)
@@ -26,7 +26,7 @@
 - [A Guide to Writing Math](http://web.cs.ucdavis.edu/~amenta/w10/writingman.pdf)
 - [Mathematical Python](https://www.math.ubc.ca/~pwalls/math-python/)
 - [Professor Kleitman's Homepage](http://www-math.mit.edu/~djk/index.html)
-- [Mathematical Thinking (Keith Devlin)](https://www.youtube.com/playlist?list=PL_onPhFCkVQiZgE9U539_QmKLJV_0YvlQ)
+- [Mathematical Thinking (Keith Devlin)](https://www.coursera.org/learn/mathematical-thinking)
 - [Multivariable Calculus](https://www.youtube.com/playlist?list=PLSQl0a2vh4HC5feHa6Rc5c0wbRTx56nF7)
 - [The Applications of Matrices](https://www.youtube.com/watch?v=rowWM-MijXU)
 - [Essence of Calculus](https://www.youtube.com/watch?v=WUvTyaaNkzM&list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr)
@@ -64,7 +64,7 @@
 - [Mathematika für Informatiker](http://page.mi.fu-berlin.de/baumeist/Mafi-Skript.pdf)
 - [Mathematika](https://www.mat.univie.ac.at/~gerald/ftp/book-mfi/mfi1.pdf)
 - [Diskrete Mathematik](http://www.cosy.sbg.ac.at/~held/teaching/diskrete_mathematik/dm_print.pdf)
-- [MFI](https://www.math.uni-sb.de/ag-schreyer/images/PDFs/teaching/ss14_mfi2/MfI123_book.pdf)
+- [MFI (archived)](https://web.archive.org/web/20210423142129/https://www.math.uni-sb.de/ag-schreyer/images/PDFs/teaching/ss14_mfi2/MfI123_book.pdf)
 - [Mathematik und Informatik](https://pdfs.semanticscholar.org/8045/874b19f50a958f3ccb0ebd5ed841fd1b1eea.pdf)
 </details>
 

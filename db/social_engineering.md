@@ -17,10 +17,9 @@
 - [Awesome Social Engineering](https://github.com/v2-dev/awesome-social-engineering)
 - [The Human Factor](https://www.exploit-db.com/docs/english/18135-social-engineering---the-human-factor.pdf)
 - [Open Security SE](http://opensecuritytraining.info/HTID_files/Day01-Social.Engineering.pdf)
-- [OWASP](https://www.owasp.org/images/5/54/Presentation_Social_Engineering.pdf)
+- [OWASP (archived)](https://web.archive.org/web/20200309060409/https://www.owasp.org/images/5/54/Presentation_Social_Engineering.pdf)
 - [SE Based Attacks](https://pdfs.semanticscholar.org/presentation/a84f/ee407e55090bc62f0d638175365a481cc9a9.pdf)
 - [Defcon 21](https://www.youtube.com/watch?v=1kkOKvPrdZ4)
-- [SE Explained](https://www.youtube.com/watch?v=r3qDA8AUy8U)
 - [Human Resources SE](https://www.youtube.com/watch?v=1pCigAw2-0g)
 </details>
 
@@ -29,7 +28,7 @@
   
   ### Materials
 - [Università di Bologna](https://amslaurea.unibo.it/2701/1/melis_andrea_tesi.pdf)
-- [IngSoc: il Fattore Umano](https://under12oot.noblogs.org/files/2014/02/IngSoc.pdf)
+- [IngSoc: il Fattore Umano (archived)](https://web.archive.org/web/20171031065136/https://under12oot.noblogs.org/files/2014/02/IngSoc.pdf)
 - [Ingegneria Sociale](http://www.erick-simionato.it/documenti/Ingegneria%20Sociale.pdf)
 - [L'Ingegneria Sociale](https://culturamblog.files.wordpress.com/2015/04/tesina_ingegneria_sociale_completa2.pdf)
 - [Hacktips](https://hacktips.it/ingegneria-sociale/)
@@ -63,7 +62,7 @@
 - [Gcfglobal](https://edu.gcfglobal.org/es/seguridad-en-internet/la-ingenieria-social/1/)
 - [Ecured](https://www.ecured.cu/Ingenier%C3%ADa_social)
 - [Revista Seguridad](https://revista.seguridad.unam.mx/numero-10/ingenier%C3%AD-social-corrompiendo-la-mente-humana)
-- [Gb-Advisors](http://www.gb-advisors.com/es/riesgos-y-amenazas-de-la-ingenieria-social/)
+- [Gb-Advisors (archived)](https://web.archive.org/web/20210306150345/https://www.gb-advisors.com/es/riesgos-y-amenazas-de-la-ingenieria-social/)
 - [Ingeniería Social](https://www.tlm.unavarra.es/pluginfile.php/11615/mod_resource/content/0/clases/11_SSI-socialeng.pdf)
 - [El Arte del Engano](http://www.seaceptanideas.com/biblio/El_Arte_del_Enga%C3%B1o.pdf)
 - [Cybercamp](https://cybercamp.es/cybercamp2014/attachments/multimedia/CyberCamp_IngenieriaSocial.pdf)

@@ -19,23 +19,23 @@
 - [Tokenizing Words](https://pythonprogramming.net/tokenizing-words-sentences-nltk-tutorial/)
 - [NLP Tutorial](https://github.com/bonzanini/nlp-tutorial)
 - [NLP from Scratch](https://blog.goodaudience.com/learn-natural-language-processing-from-scratch-7893314725ff)
-- [Gluon-NLP](https://gluon-nlp.mxnet.io/)
+- [Gluon-NLP (archived)](https://web.archive.org/web/20201001144850/https://gluon-nlp.mxnet.io/)
 - [Hasso Plattner Institut](https://hpi.de/fileadmin/user_upload/fachgebiete/plattner/teaching/NaturalLanguageProcessing/NLP2016/NLP01_IntroNLP.pdf)
 - [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/ed3book.pdf)
-- [NLP Intro](https://courses.cs.ut.ee/LTAT.01.001/2017_fall/uploads/Main/Lecture1.pdf)
+- [NLP Intro (archived)](https://web.archive.org/web/20200923185629/https://courses.cs.ut.ee/LTAT.01.001/2017_fall/uploads/Main/Lecture1.pdf)
 - [A Gentle Introduction](https://ufal.mff.cuni.cz/~hladka/2013/docs/day-1.posted.pdf)
 - [NLP: Algorithms and Applications](https://homes.cs.washington.edu/~nasmith/slides/wsdm-1-31-15.pdf)
 - [NLP Revised](https://www.cl.cam.ac.uk/teaching/2002/NatLangProc/revised.pdf)
 - [NLP Background](https://datajobs.com/data-science-repo/NLP-Background-%5BSU%5D.pdf)
 - [History of NLP](http://ocw.u-tokyo.ac.jp/lecture_files/is_01/12/notes/en/12.history-langinfo.pdf)
 - [University of North Carolina](https://www.cs.unc.edu/~mbansal/teaching/slides/nlp_comp790_fall2016_lec1_aug24-intro.pdf)
-- [NLP Teaching](https://www3.nd.edu/~dchiang/teaching/nlp/2018/readings.html)
+- [NLP Teaching (archived)](https://web.archive.org/web/20210414012800/https://www3.nd.edu/~dchiang/teaching/nlp/2018/readings.html)
 - [Neural Networks Models for NLP](https://u.cs.biu.ac.il/~yogo/nnlp.pdf)
 - [Crash Course](https://www.youtube.com/watch?v=fOvTtapxa9c)
 - [Stanford Lectures](https://www.youtube.com/watch?v=OQQ-W_63UgQ&amp;list=PL3FW7Lu3i5Jsnh1rnUwq_TcylNr7EkRe6)
 - [University of Michigan](https://www.youtube.com/watch?v=n25JjoixM3I&amp;list=PLLssT5z_DsK8BdawOVCCaTCO99Ya58ryR)
 - [FreeCodeCamp Tutorial](https://www.youtube.com/watch?v=X2vAabgKiuM&amp;t=10s)
-- [A Deep Dive into NLP with PyTorch](https://www.youtube.com/watch?v=4jROlXH9Nvc)
+- [A Deep Dive into NLP with PyTorch](https://www.youtube.com/watch?v=Apx_1erbQB4)
 - [Real-World Natural Language Processing](https://www.manning.com/books/real-world-natural-language-processing)
 </details>
 
@@ -52,7 +52,6 @@
   
   ### Materials
 - [Computerlinguistik](https://de.wikipedia.org/wiki/Computerlinguistik)
-- [Naturlicher Sprache](http://www.ec.tuwien.ac.at/~salamon/download/NatuerlicheSprache.pdf)
 - [Modelle Der Computerlinguistik](http://www.informatik.uni-leipzig.de/~graebe/Texte/FiettaGienappMcCann-16-Folien.pdf)
 - [Intro to Computational Linguistics](https://www.noname-ev.de/wiki/uploads/a/a3/Computerlinguistik.pdf)
 - [Universität Zürich](https://www.cl.uzh.ch/dam/jcr:ffffffff-b2e3-81a5-ffff-fffff7c4f4a7/ecl1.0.l.pdf)
@@ -62,8 +61,8 @@
   <summary>Italian</summary>
   
   ### Materials
-- [Linguistica Computazionale](http://www1.unipa.it/sorce/didattica/sei1213/SEI1213_01_Linguistica_Computazionale_intro.pdf)
-- [Introduzione NLP](https://www.dia.uniroma3.it/~ia/docs/old/Introduzione_NLP.pdf)
+- [Linguistica Computazionale (archived)](https://web.archive.org/web/20180329110357/http://www1.unipa.it:80/sorce/didattica/sei1213/SEI1213_01_Linguistica_Computazionale_intro.pdf)
+- [Introduzione NLP (archived)](https://web.archive.org/web/20220118092826/http://www.dia.uniroma3.it/~ia/docs/old/Introduzione_NLP.pdf)
 - [Elaborazione del Linguaggio Naturale](http://didawiki.di.unipi.it/doku.php/magistraleinformatica/eln/start)
 - [ELN](http://www.di.unipi.it/~cappelli/processi.html)
 - [Unito.it](http://www.di.unito.it/~bosco/lingue2013/NLP-1-11marzo13.pdf)
@@ -77,7 +76,7 @@
   ### Materials
 - [Processamento de Linguagem Natural](https://www.ime.usp.br/~slago/IA-pln.pdf)
 - [Brincando com NLP](https://leportella.com/pt-br/2017/11/30/brincando-de-nlp-com-spacy.html)
-- [UFABC](http://professor.ufabc.edu.br/~jesus.mena/courses/pln-1q-2018/)
+- [UFABC (archived)](https://web.archive.org/web/20200223194553/http://professor.ufabc.edu.br:80/~jesus.mena/courses/pln-1q-2018/)
 - [Uma Introdução ao NLP](https://imasters.com.br/back-end/falando-em-voz-alta-uma-introducao-ao-processamento-de-linguagem-natural)
 - [Processamento de Linguagem Natural e Extração de Conhecimento](https://estudogeral.sib.uc.pt/bitstream/10316/35676/1/Processamento%20de%20Linguagem%20Natural%20e%20Extracao%20de%20Conhecimento.pdf)
 - [Faculdade de Tecnologia de São Paulo](https://www.ime.usp.br/~slago/pl-12.pdf)

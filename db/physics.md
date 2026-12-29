@@ -14,7 +14,7 @@
 - [How to Learn Electronics](https://www.build-electronic-circuits.com/how-to-learn-electronics/)
 - [Learn About Electronics](http://www.learnabout-electronics.org/)
 - [Tutorialspoint Electronic](https://www.tutorialspoint.com/electronic_circuits/)
-- [Fundamentals of Electronic](http://www-mdp.eng.cam.ac.uk/web/library/enginfo/electrical/hong1.pdf)
+- [Fundamentals of Electronic (archived)](https://web.archive.org/web/20210116024743/http://www-mdp.eng.cam.ac.uk/web/library/enginfo/electrical/hong1.pdf)
 - [Circuit Symbols](http://web.gps.caltech.edu/~als/IRMS/course-materials/lecture-1---electricity/circuit-symbols.pdf)
 - [Molecular Electronics](https://www.cs.cmu.edu/~seth/papers/mircea-ieee03.pdf)
 - [Digital Electronics](https://www.cl.cam.ac.uk/teaching/0708/DigElec/Digital_Electronics_pdf.pdf)
@@ -54,8 +54,7 @@
   <summary>Italian</summary>
   
   ### Materials
-- [Elettronica di Base](https://digilander.libero.it/nick47/index.htm#rife1)
-- [Lezioni Elettronica Digitale](http://web.fe.infn.it/~savrie/lectures_1112/digitale_2012_feb_prov.pdf)
+- [Elettronica di Base (archived)](https://web.archive.org/web/20190724052931/https://digilander.libero.it/nick47/index.htm)
 - [Le Basi](http://www.criptonite.org/sez_didattica/materiale/digitale/CAP_1DIG.pdf)
 - [ED con Esperimenti](http://www.introni.it/pdf/Jackson%20-%20Elettronica%20Digitale%20-%20part%201.pdf)
 </details>
@@ -85,7 +84,7 @@
 - [Skhemotekhniku](http://kpe.hww.ru/BOOKS/Vvedenie_v_tcifrovuiu_skhemotekhniku_(Novikov).pdf)
 - [Digital Design](http://easyelectronics.ru/files/Book/digital-design-and-computer-architecture-russian-translation.pdf)
 - [Digital Electronics](https://www.bsuir.by/m/12_100229_1_85482.pdf)
-- [The Physical Foundations of the Operation of Modern Computers](https://www.kazedu.kz/referat/53306)
+- [The Physical Foundations of the Operation of Modern Computers (archived)](https://web.archive.org/web/20201023023732/https://www.kazedu.kz/referat/53306)
 </details>
 
 <details>

@@ -18,7 +18,7 @@
 - [Max Planck Institute](http://www.kyb.tuebingen.mpg.de/research/dep.html)
 - [Introduction to Cybernetics](https://pangaro.com/design-is/Cybernetics-minimized-v8b.pdf)
 - [Cybernetics and the Theory of Knowledge](http://vonglasersfeld.com/papers/255.pdf)
-- [Cybernetics Article](http://21stcenturywiener.org/wp-content/uploads/2013/11/Cybernetics-by-D.A.-Mindell.pdf)
+- [Cybernetics Article (archived)](https://web.archive.org/web/20210925211755/https://21stcenturywiener.org/wp-content/uploads/2013/11/Cybernetics-by-D.A.-Mindell.pdf)
 - [Application of Cybernetics](https://arxiv.org/pdf/1311.0257.pdf)
 - [Past, Present and Future of Cybernetics](http://www.linkgroup.hu/docs/13Systems.pdf)
 - [An Introduction to Cybernetics](http://dspace.utalca.cl/bitstream/1950/6344/2/IntroCyb.pdf)
@@ -33,9 +33,9 @@
 - [The Future of Artificial Intelligence and Cybernetics](https://www.technologyreview.com/s/602830/the-future-of-artificial-intelligence-and-cybernetics/)
 - [A Logical Calculus of the Ideas Immanent in Nervous Activity](http://www.cse.chalmers.se/~coquand/AUTOMATA/mcp.pdf)
 - [Python Robotics Programming](http://academy.visualcomponents.com/courses/python-robotics-programming-a-robot-with-python/)
-- [An Intro to Robotics](https://www.ohio.edu/mechanical-faculty/williams/html/PDF/IntroRob.pdf)
+- [An Intro to Robotics (archived)](https://web.archive.org/web/20210419190701/https://www.ohio.edu/mechanical-faculty/williams/html/PDF/IntroRob.pdf)
 - [What is Robotics](http://www.electronicsteacher.com/robotics/what-is-robotics.php)
-- [Robotics Tutorial](https://www.javatpoint.com/robotics-tutorial)
+- [Robotics Tutorial](https://www.tpointtech.com/robotics-tutorial)
 - [How to Build your First Robot](http://www.societyofrobots.com/robot_tutorial.shtml)
 - [Robotics with Python](https://pythonprogramming.net/robotics-raspberry-pi-tutorial-gopigo-introduction/)
 - [Introduction to Robotics](http://engineering.nyu.edu/mechatronics/smart/pdf/Intro2Robotics.pdf)
@@ -52,7 +52,6 @@
 - [Robotics by Prof. Pratihar](https://www.youtube.com/watch?v=rYWJdZ5qg6M&amp;list=PLbRMhDVUMngcdUbBySzyzcPiFTYWr4rV_)
 - [Lecture Collection, Introduction to Robotics](https://www.youtube.com/watch?v=0yD3uBshJB0&amp;list=PL65CC0384A1798ADF)
 - [AI for Robotics](https://www.youtube.com/watch?v=Uqt_pRbR8rI&amp;list=PLAwxTw4SYaPkCSYXw6-a_aAoXVKLDwnHK)
-- [Robot, Isaac Asimov Audiobook](https://www.youtube.com/watch?v=3MKehEokycA)
 - [What is Cybernetics](https://www.youtube.com/watch?v=JJ6orMfmorg)
 - [Robot Dynamics and Control](https://home.deib.polimi.it/gini/robot/docs/spong.pdf)
 </details>
@@ -84,7 +83,7 @@
 - [Kybernetik Und Systemtheorie](https://www.vordenker.de/downloads/kybmed.pdf)
 - [Robotik](https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.130/Arbeitsgruppen/Robotics/Robotik/Robotik-Skript_07-08.pdf)
 - [Robotik 2](https://www.tu-chemnitz.de/informatik/KI/scripts/ws0405/KI_Schule/KI-Schule-04-lehr-3.pdf)
-- [Grundlagen der Robotik](https://homepages.thm.de/~hg6458/Robotik/Robotik.pdf)
+- [Grundlagen der Robotik (archived)](https://web.archive.org/web/20220302003043/https://homepages.thm.de/~hg6458/Robotik/Robotik.pdf)
 </details>
 
 <details>
@@ -92,7 +91,7 @@
   
   ### Materials
 - [La Cibernetica](http://www.fedoa.unina.it/8517/1/Leone_Montagnini_23.pdf)
-- [L'Ipotesi Cibernetica](https://maldoror.noblogs.org/files/2012/09/TIQQUN-IpotesiCibernetica.pdf)
+- [L'Ipotesi Cibernetica (archived)](https://web.archive.org/web/20210324184341/https://maldoror.noblogs.org/files/2012/09/TIQQUN-IpotesiCibernetica.pdf)
 - [La Science des Systèmes](https://www.syti.net/Cybernetics.html)
 - [Il Mondo dei Robot](https://www.itisondrio.org/jupgrade/images/stories/varie_alunni/tesine/il_mondo_dei_robot_negrini_10-11.pdf)
 - [Evoluzione della Robotica](http://didawiki.cli.di.unipi.it/lib/exe/fetch.php/pro/lezione_a.ii_-_introduzione_alla_percezione_robotica_parte3_.pdf)
@@ -103,7 +102,7 @@
   
   ### Materials
 - [A Robótica no Ensino e Aprendizagem de Programação](https://repositorio.iscte-iul.pt/bitstream/10071/15076/1/A%20Rob%C3%B3tica%20no%20Ensino%20e%20Aprendizagem%20de%20Programa%C3%A7%C3%A3o.pdf)
-- [Apostila de Robótica](http://www.joinville.udesc.br/portal/professores/silas/materiais/Apostila_de_Robotica.pdf)
+- [Apostila de Robótica (archived)](https://web.archive.org/web/20181123170906/http://www.joinville.udesc.br:80/portal/professores/silas/materiais/Apostila_de_Robotica.pdf)
 - [Tutorial em Robôs de Combate](http://www.robot.bmstu.ru/files/books/%5BRobotic%5D%20Tutorial%20RioBotz.pdf)
 - [Oficina de Robótica](http://oficinaderobotica.ufsc.br/files/2013/04/Programa%C3%A7%C3%A3o-em-Arduino-M%C3%B3dulo-B%C3%A1sico.pdf)
 - [Arte e Robótica](http://www.diaadiaeducacao.pr.gov.br/portals/cadernospde/pdebusca/producoes_pde/2013/2013_fap_arte_pdp_mauri_sebastiao_de_franca.pdf)
@@ -122,7 +121,7 @@
   <summary>Spanish</summary>
   
   ### Materials
-- [Cibernética](https://www.monografias.com/trabajos/cibernetica/cibernetica.shtml)
+- [Cibernética (archived)](https://web.archive.org/web/20210426235921/https://www.monografias.com/trabajos/cibernetica/cibernetica.shtml)
 - [Ecured](https://www.ecured.cu/Cibern%C3%A9tica)
 - [Universidad de Barcelona](https://campus.usal.es/~teoriaeducacion/rev_numero_02/n2_art_gros.htm)
 - [El Origen de la Cibernética](https://www.amc.edu.mx/revistaciencia/images/revista/67_1/PDF/Presentacion.pdf)

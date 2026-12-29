@@ -26,7 +26,7 @@
 - [R Resources](http://heather.cs.ucdavis.edu/~matloff/r.html)
 - [Neon Science](https://www.neonscience.org/getting-started-r)
 - [Peter's R Programming Pages](https://warwick.ac.uk/fac/sci/moac/people/students/peter_cock/r/)
-- [Developer IBM](https://developer.ibm.com/dwblog/2018/why-r-programming-language-data-analytics/)
+- [Developer IBM (archived)](https://web.archive.org/web/20191013233320/https://developer.ibm.com/dwblog/2018/why-r-programming-language-data-analytics/)
 - [Wikiversity](https://en.wikiversity.org/wiki/R_(programming_language))
 - [MSc R Programming](http://www.stats.ox.ac.uk/~evans/Rprog/)
 - [Eduonix](https://www.eduonix.com/courses/Software-Development/r-programming-for-absolute-beginners)
@@ -49,7 +49,6 @@
 - [Creating Your Own R Package](https://web.mit.edu/insong/www/pdf/rpackage_instructions.pdf)
 - [Analytics Vidhya](https://www.analyticsvidhya.com/blog/2016/02/complete-tutorial-learn-data-science-scratch/)
 - [Spatial Data Science with R](https://www.rspatial.org/)
-- [OOP in R](https://homes.di.unimi.it/~valentini/SlideCorsi/IA1011/IntroOO.pdf)
 - [RStudio Users Guide](https://www2.stat.duke.edu/courses/Spring14/sta101.001/UsersGuide.pdf)
 - [Text Mining with R](https://www.tidytextmining.com/)
 - [Producing Simple Graphs with R](https://www.harding.edu/fmccown/r/)
@@ -97,7 +96,6 @@
 - [Introduzione a R](https://cran.r-project.org/doc/contrib/manuale.0.3.pdf)
 - [Breve Introduzione a R](http://www.ecology.unibo.it/page/Breve%20Introduzione%20a%20R.pdf)
 - [Introduzione alla Statistica Descritiva con R](http://www2.unipr.it/~brunic22/mysite/dispensaTdAI.pdf)
-- [Introduzione al Linguaggio R](https://homes.di.unimi.it/~valentini/SlideCorsi/LPbio0809/IntroduzioneR.pdf)
 - [Statistica Descritiva con R](http://www.di.univr.it/documenti/OccorrenzaIns/matdid/matdid441997.pdf)
 </details>
 

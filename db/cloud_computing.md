@@ -11,9 +11,9 @@
 - [Intellipaat](https://intellipaat.com/blog/cloud-computing-tutorial/)
 - [Guru 99](https://www.guru99.com/cloud-computing-for-beginners.html)
 - [Tutorialspoint](https://www.tutorialspoint.com/cloud_computing/)
-- [Javatpoint](https://www.javatpoint.com/cloud-computing-tutorial)
+- [Javatpoint (archived)](https://web.archive.org/web/20210516151305/https://www.javatpoint.com/cloud-computing-tutorial)
 - [Simplilearn](https://www.simplilearn.com/cloud-computing-tutorial-video)
-- [W3schools.in](https://www.w3schools.in/cloud-computing/cloud-computing/)
+- [W3schools.in (archived)](https://web.archive.org/web/20210415075030/https://www.w3schools.in/cloud-computing/cloud-computing/)
 - [Amazon AWS Tutorial](https://www.edureka.co/blog/amazon-aws-tutorial/)
 - [Tutorialride](https://www.tutorialride.com/cloud-computing/cloud-computing-tutorial.htm)
 - [Cloud Computing for Beginners](https://www.eduonix.com/courses/Software-Development/Learn-Cloud-Computing-from-Scratch-for-Beginners)
@@ -70,10 +70,9 @@
   ### Materials
 - [Computação em Nuvem UFRJ](https://www.gta.ufrj.br/ensino/eel879/trabalhos_vf_2009_2/seabra/introducao.html)
 - [O Que é Cloud Computing](https://rockcontent.com/blog/cloud-computing/)
-- [Profissionais TI](https://www.profissionaisti.com.br/computacao-em-nuvem/)
+- [Profissionais TI (archived)](https://web.archive.org/web/20210512163153/https://www.profissionaisti.com.br/computacao-em-nuvem/)
 - [Computação em Nuvem](http://livroaberto.ibict.br/bitstream/1/861/1/COMPUTA%C3%87%C3%83O%20EM%20NUVEM.pdf)
 - [Introdução a Computação em Nuvem](http://www.each.usp.br/dc/aulas/ComputacaoEmNuvem-DanielCordeiro.pdf)
-- [Introdução à Computação na Nuvem](http://www-di.inf.puc-rio.br/~endler/courses/Cloud/Intro.pdf)
 - [Computação em Nuvem](https://www.verup.com.br/lp-cloud/%5beBook%5dVerup-computacao-em-nuvem.pdf)
 - [Computação em Nuvem e Governança](https://www.publicacoesacademicas.uniceub.br/gti/article/viewFile/4207/3613)
 </details>

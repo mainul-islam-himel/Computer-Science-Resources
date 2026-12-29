@@ -26,7 +26,7 @@
 - [Max Planck Institut](https://www.mpi-inf.mpg.de/departments/computer-graphics/publications/)
 - [CS384G](https://www.cs.utexas.edu/users/fussell/courses/cs384g/schedule.shtml)
 - [CSCI 441](http://cs-courses.mines.edu/csci441/resources.html)
-- [CS 4300/5310](https://course.ccs.neu.edu/cs5310sp13/readings.html)
+- [CS 4300/5310 (archived)](https://web.archive.org/web/20200808003534/https://course.ccs.neu.edu/cs5310sp13/readings.html)
 - [CG Resources](http://kesen.realtimerendering.com/)
 - [CS447/547](https://web.cecs.pdx.edu/~fliu/courses/cs447/)
 - [Carnegie Mellon Graphics](http://graphics.cs.cmu.edu/)
@@ -34,7 +34,7 @@
 - [Graphics, Geometry & Multimedia](https://www.graphics.rwth-aachen.de/course/155/)
 - [Saarland University](https://graphics.cg.uni-saarland.de/publications/)
 - [Intechopen](https://www.intechopen.com/books/computer-graphics)
-- [Lund University](http://cs.lth.se/edaf80/lectures/)
+- [Lund University (archived)](https://web.archive.org/web/20200919151609/http://cs.lth.se/edaf80/lectures/)
 - [COMP 175](http://www.cs.tufts.edu/comp/175/)
 - [Charles University](https://cgg.mff.cuni.cz/publikace.en.php)
 - [Computer Graphics and Visualization](https://graphics.tudelft.nl/publications/)
@@ -45,9 +45,9 @@
 - [Journal of Computer Graphics Techniques](http://jcgt.org/)
 - [Introduction to Computer Graphics](https://math.hws.edu/eck/cs424/downloads/graphicsbook-linked.pdf)
 - [A Short Intro to Computer Graphics](https://people.csail.mit.edu/fredo/Depiction/1_Introduction/reviewGraphics.pdf)
-- [Fundamentals of Computer Graphics](http://personal.ee.surrey.ac.uk/Personal/J.Collomosse/pubs/cm20219.pdf)
+- [Fundamentals of Computer Graphics (archived)](https://web.archive.org/web/20201025093136/http://personal.ee.surrey.ac.uk/Personal/J.Collomosse/pubs/cm20219.pdf)
 - [History of Computer Graphics](https://graphics.stanford.edu/courses/cs248-02/History-of-graphics/History-of-graphics.pdf)
-- [Intro Graphics](https://www.inf.ed.ac.uk/teaching/courses/cg/Web/intro_graphics.pdf)
+- [Intro Graphics (archived)](https://web.archive.org/web/20211024083141/http://www.inf.ed.ac.uk/teaching/courses/cg/Web/intro_graphics.pdf)
 - [Computer Graphics & Image Processing](https://www.cl.cam.ac.uk/teaching/1998/CGraphIP/cgip.pdf)
 - [CS 217 Princeton](https://www.cs.princeton.edu/courses/archive/spr02/cs217/lectures/)
 - [A Model of Visual Masking](http://web.cse.ohio-state.edu/~parent.1/classes/782/Papers/Ferwerda97Alt.pdf)
@@ -59,7 +59,7 @@
 - [Computer Graphics Presentation](https://www.csie.ntu.edu.tw/~cyy/courses/csit/10spring/graphics.pdf)
 - [CG - An Object Oriented Approach](https://doras.dcu.ie/19191/1/Paul_O%27Connell_20130621093457.pdf)
 - [Intro to Visualization and CG](https://www.kth.se/social/files/55ef2619f27654701b4c8e87/01_Introduction.pdf)
-- [Overview of 3D Computer Graphics](https://people.cs.clemson.edu/~dhouse/courses/405/notes/3d-survey.pdf)
+- [Overview of 3D Computer Graphics (archived)](https://web.archive.org/web/20210509141848/https://people.cs.clemson.edu/~dhouse/courses/405/notes/3d-survey.pdf)
 - [CS559: Computer Graphics](http://pages.cs.wisc.edu/~lizhang/courses/cs559-2010s/syllabus/02-15-morphing/morphing.pdf)
 - [3D Graphics: Crash Course](https://www.youtube.com/watch?v=TEAtmCYYKZA)
 - [A Brief History of Graphics](https://www.youtube.com/watch?v=QyjyWUrHsFc)
@@ -76,7 +76,7 @@
   
   ### Materials
 - [LMU](https://www.medien.ifi.lmu.de/lehre/ss13/cg1/)
-- [Computergrafik](https://www.cs.umd.edu/~zwicker/courses/computergraphics/03_Projection.pdf)
+- [Computergrafik (archived)](https://web.archive.org/web/20240510020741/https://www.cs.umd.edu/~zwicker/courses/computergraphics/03_Projection.pdf)
 - [Perspectives in CG](https://www.st.cs.uni-saarland.de/edu/perspektiven/seidel.pdf)
 - [Computergrafik, Universität Osnabrück](http://www-lehre.inf.uos.de/~cg/2010/PDF/skript.pdf)
 - [Computergrafik und Farbmetrik](http://farbe.li.tu-berlin.de/BUA4BF.PDF)
@@ -89,7 +89,7 @@
 - [Computer Grafica](https://www.accademiadicatania.com/admin/upload/file/3p8i_APPUNTI_COMPUTER_ART.pdf)
 - [Matematica e Computer Grafica](http://www.matematica.it/impedovo/articoli/Matematica%20e%20computer%20grafica.pdf)
 - [Presentazione](http://www.uccellacci.it/download_corso_grafica_2007/presentazione_def_compressa.pdf)
-- [Manuale di Grafica Digitale](https://www.uniroma1.it/sites/default/files/allegati/Manualegraficadigitale_150515.pdf)
+- [Manuale di Grafica Digitale (archived)](https://web.archive.org/web/20151024183142/http://www.uniroma1.it/sites/default/files/allegati/Manualegraficadigitale_150515.pdf)
 </details>
 
 <details>
@@ -115,7 +115,7 @@
 - [Grafika](http://grafika.me/)
 - [CG Study Book](http://portal.tpu.ru:7777/SHARED/j/JBOLOTOVA/academic/ComputerGraphics/CGStudyBook.pdf)
 - [Postnov](http://ng-kg.kpi.ua/files/postnov_compgr.pdf)
-- [CG3](http://cph.phys.spbu.ru/documents/First/CG3.pdf)
+- [CG3 (archived)](https://web.archive.org/web/20181123113535/http://cph.phys.spbu.ru:80/documents/First/CG3.pdf)
 </details>
 
 <details>

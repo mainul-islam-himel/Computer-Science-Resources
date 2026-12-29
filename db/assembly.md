@@ -10,13 +10,13 @@
 - [Assembly Programming](https://homepage.cs.uiowa.edu/~ghosh/8-29-13.pdf)
 - [6502 Introduction](http://www.obelisk.me.uk/6502/)
 - [Nayuki](https://www.nayuki.io/page/a-fundamental-introduction-to-x86-assembly-programming)
-- [Assembly Programming](https://www.freebsd.org/doc/en_US.ISO8859-1/books/developers-handbook/x86.html)
+- [Assembly Programming (archived)](https://web.archive.org/web/20201223012958/https://www.freebsd.org/doc/en_US.ISO8859-1/books/developers-handbook/x86.html)
 - [x86 Assembly Guide](http://www.cs.virginia.edu/~evans/cs216/guides/x86.html)
 - [Wikibooks](https://en.wikibooks.org/wiki/X86_Assembly)
 - [Assembly Beginners](https://securityxploded.com/assembly-programming-beginners-guide.php)
-- [Assembly Ubuntu](http://www.egr.unlv.edu/~ed/x86.html)
+- [Assembly Ubuntu (archived)](https://web.archive.org/web/20210506054404/http://www.egr.unlv.edu/~ed/x86.html)
 - [x86 Assembly](https://teambi0s.gitlab.io/bi0s-wiki/reversing/asm/)
-- [Assembly Programming](http://www.peter-cockerell.net/aalp/html/frames.html)
+- [Assembly Programming (archived)](https://web.archive.org/web/20210824105417/http://www.peter-cockerell.net/aalp/html/frames.html)
 - [IA-32 Assembly Programming](http://www.cs.umd.edu/~meesh/cmsc311/links/handouts/ia32.pdf)
 - [The Art of Assembly Language](https://www.ic.unicamp.br/~pannain/mc404/aulas/pdfs/Art%20Of%20Intel%20x86%20Assembly.pdf)
 - [Introduction to MIPS](https://cupola.gettysburg.edu/cgi/viewcontent.cgi?article=1001&amp;context=oer)
@@ -85,7 +85,6 @@
   ### Materials
 - [Assembly Iniciante](http://www.avr-asm-download.de/beginner_pt.pdf)
 - [Introdução à Programção em Assembly](https://fenix.tecnico.ulisboa.pt/downloadFile/1970943312312149/3-intro-assembly.pdf)
-- [Linguagem Assembly](http://www.dca.fee.unicamp.br/~leopini/DISCIPLINAS/EA869/2018-1/c3-ARM-3.pdf)
 </details>
 
 <details>

@@ -24,7 +24,6 @@
 - [Bash Pitfalls](https://mywiki.wooledge.org/BashPitfalls)
 - [Basics of Bash](https://clubmate.fi/basics-of-bash-programming-aka-shell-scripting/)
 - [Reddit](https://www.reddit.com/r/bash/)
-- [Basic Bash Programming](https://www.uio.no/studier/emner/matnat/ifi/INF3331/h11/bash.pdf)
 - [Bash Scripting for Beginning System Administrators](https://www.ibm.com/developerworks/aix/library/au-getstartedbash/index.html)
 - [Bash Overview](https://www.cs.cmu.edu/~15131/f17/topics/bash/)
 - [Cheat.sh](https://cheat.sh/)
@@ -36,9 +35,9 @@
 - [Shell Scripting Cookbook](https://gutl.jovenclub.cu/wp-content/uploads/2013/10/Linux.Shell_.Scripting.Cookbook.pdf)
 - [Bash Cheat Sheet](https://github.com/LeCoupa/awesome-cheatsheets/blob/master/languages/bash.sh)
 - [Bash Great Reference](https://ss64.com/bash/)
-- [Getting Started with Bash](http://www.hypexr.org/bash_tutorial.php)
+- [Getting Started with Bash (archived)](https://web.archive.org/web/20210504201218/http://www.hypexr.org/bash_tutorial.php)
 - [Bash Advanced Topics](https://storm.cis.fordham.edu/~zhang/cs3130/slides/ShellAdvanced.pdf)
-- [Basic Shell Scripting](http://www.hpc.lsu.edu/training/weekly-materials/2016-Fall/HPC_Shell_Scripting_Fall2016.pdf)
+- [Basic Shell Scripting (archived)](https://web.archive.org/web/20220121015846/http://www.hpc.lsu.edu/training/weekly-materials/2016-Fall/HPC_Shell_Scripting_Fall2016.pdf)
 - [Run Bash Online](https://rextester.com/l/bash)
 - [Bash Shell Programming in Linux](https://arachnoid.com/linux/shell_programming.html)
 - [101 Bash Commands and Tips for Beginners to Experts](https://dev.to/awwsmm/101-bash-commands-and-tips-for-beginners-to-experts-30je)
@@ -57,8 +56,8 @@
 - [Programmation en Bash](http://www.iro.umontreal.ca/~lesagee/bash.html)
 - [Wikibook Bash](https://fr.wikibooks.org/wiki/Programmation_Bash/Scripts)
 - [Programmation Bash](https://upload.wikimedia.org/wikipedia/commons/1/1a/Programmation_Bash-fr.pdf)
-- [OpenClassRooms](https://openclassrooms.com/fr/courses/43538-reprenez-le-controle-a-laide-de-linux/42867-introduction-aux-scripts-shell)
-- [Introduction à la programmation en Bash](http://aral.iut-rodez.fr/fr/sanchis/enseignement/bash/)
+- [OpenClassRooms (archived)](https://web.archive.org/web/20210521141108/https://openclassrooms.com/fr/courses/43538-reprenez-le-controle-a-laide-de-linux/42867-introduction-aux-scripts-shell)
+- [Introduction à la programmation en Bash (archived)](https://web.archive.org/web/20210304131542/http://aral.iut-rodez.fr/fr/sanchis/enseignement/bash/)
 - [Shells de Linux](http://hautrive.free.fr/linux/page-shell-linux.html)
 </details>
 
@@ -70,7 +69,7 @@
 - [Guida Avanzata di Scripting Bash](https://www.dmi.unict.it/diraimondo/web/wp-content/uploads/classes/so/mirror-stuff/abs-guide.pdf)
 - [La Shell di Unix](http://www.di.unipi.it/~cardillo/labso/files/note-shell/bash-02-I-scripting.pdf)
 - [Guida Avanzata](http://www.pluto.it/files/ildp/guide/abs/index.html)
-- [Programmazione Bash](https://homes.di.unimi.it/piuri/pages/didattica/SO/mat/3-scripting.pdf)
+- [Programmazione Bash (archived)](https://web.archive.org/web/20211129044956/https://homes.di.unimi.it/piuri/pages/didattica/SO/mat/3-scripting.pdf)
 - [La Programmazione di Shell](http://profs.sci.univr.it/~bombieri/LESO0809/pdf/4-ProgrammazioneShell.pdf)
 - [Programmazione della Shell](https://www.edatlas.it/scarica/informatica/info_reti_sistemi/Inserto1/Linux5.pdf)
 </details>
@@ -114,5 +113,5 @@
 - [Linux y Bash](http://www.aprendeaprogramar.com/course/view.php?id=10)
 - [Programación Shell](https://www.freeshell.de/~rasoda/programacion/guia-shell.pdf)
 - [Programación de Shell Scripts](https://www.fceia.unr.edu.ar/~diegob/so/presenta/02-ShellScripts.pdf)
-- [Programación Shell-Script](http://persoal.citius.usc.es/tf.pena/ASR/Tema_2html/node20.html)
+- [Programación Shell-Script (archived)](https://web.archive.org/web/20210613081529/https://persoal.citius.usc.es/tf.pena/ASR/Tema_2html/node20.html)
 </details>

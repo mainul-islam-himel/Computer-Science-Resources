@@ -70,12 +70,12 @@
 - [Arangodb](https://www.arangodb.com/tutorials/tutorial-python/)
 - [Python Programming](http://www-personal.umich.edu/~mejn/cp/chapters/programming.pdf)
 - [CS106A: Programming Methodologies](http://web.stanford.edu/class/cs106a/)
-- [Python for Physics and Astronomy](http://prancer.physics.louisville.edu/astrowiki/index.php/Python_for_Physics_and_Astronomy)
+- [Python for Physics and Astronomy (archived)](https://web.archive.org/web/20210926012559/https://prancer.physics.louisville.edu/astrowiki/index.php/Python_for_Physics_and_Astronomy)
 - [Python for Science](http://www.physics.nyu.edu/pine/pymanual/html/pymanMaster.html)
 - [From Python to NumPy](https://www.labri.fr/perso/nrougier/from-python-to-numpy/)
 - [Pandas](https://pandas.pydata.org/pandas-docs/stable/tutorials.html)
 - [Devcenter Heroku](https://devcenter.heroku.com/articles/getting-started-with-python)
-- [Essentia](http://essentia.upf.edu/documentation/essentia_python_tutorial.html)
+- [Essentia](https://essentia.upf.edu/essentia_python_tutorial.html)
 - [SQLite Tutorial](http://www.sqlitetutorial.net/sqlite-python/)
 - [W3resource](https://www.w3resource.com/python/python-tutorial.php)
 - [Google Python](https://developers.google.com/edu/python/)
@@ -94,7 +94,7 @@
 - [Socratica](https://www.youtube.com/watch?v=bY6m6_IIN94&amp;list=PLi01XoE8jYohWFPpC17Z-wWhPOSuh8Er-)
 - [Python Algorithms for Interviews](https://www.youtube.com/watch?v=p65AHm9MX80&amp;t=)
 - [Intermediate Python Programming Course](https://www.youtube.com/watch?v=HGOBQPFzWKo)
-- [MIT 6.0001](https://www.youtube.com/watch?v=ytpJdnlu9ug&amp;list=PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA)
+- [MIT 6.0001](https://www.youtube.com/watch?v=nykOeWgQcHM&list=PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA)
 - [MIT 6.00](https://www.youtube.com/watch?v=k6U-i4gXkLM&amp;list=PL4C4720A6F225E074)
 - [MIT 6.00SC](https://www.youtube.com/watch?v=bX3jvD7XFPs&amp;list=PLB2BE3D6CA77BB8F7)
 - [Computational Physics](http://www-personal.umich.edu/~mejn/computational-physics/)
@@ -146,7 +146,7 @@
   ### Materials
 - [Python.jp](https://www.python.jp/)
 - [Sejuku](https://www.sejuku.net/blog/7720)
-- [Dividable](https://dividable.net/python/python-basic-tutorial)
+- [Dividable (archived)](https://web.archive.org/web/20190405010622/https://dividable.net/python/python-basic-tutorial/)
 </details>
 
 <details>
@@ -155,7 +155,7 @@
   ### Materials
 - [Python Iluminado](https://pythoniluminado.netlify.app)
 - [Devmedia](https://www.devmedia.com.br/guia/python/37024)
-- [Pyscience-brasil](http://pyscience-brasil.wikidot.com/python:python-oq-e-pq)
+- [Pyscience-brasil (archived)](https://web.archive.org/web/20210803041457/http://pyscience-brasil.wikidot.com/python:python-oq-e-pq)
 - [Python.org.br](https://python.org.br/introducao/)
 - [Progbio Python](https://www.inf.pucrs.br/flash/progbio/aulas/seq/build/progbio/Python.html)
 - [Pythonclub](http://pythonclub.com.br/)
@@ -167,7 +167,6 @@
 - [Curso Python](https://media.readthedocs.org/pdf/curso-python/latest/curso-python.pdf)
 - [Curso de Python](https://www.youtube.com/watch?v=S9uPNppGsGo&amp;list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6)
 - [Aulas Python](https://www.youtube.com/watch?v=lJjR906426o&amp;list=PLfCKf0-awunOu2WyLe2pSD2fXUo795xRe)
-- [Python 101](https://www.youtube.com/watch?v=tS0BsCSDbzM&amp;list=PLV7VqBqvsd_3yRYYWrHkziPL6izzrUIkp)
 - [Python Academy](https://pythonacademy.com.br/blog/)
 </details>
 

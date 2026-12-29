@@ -6,9 +6,9 @@
   ### Materials
 - [Haskell Documentation](https://www.haskell.org/documentation)
 - [Wikipedia](https://en.wikipedia.org/wiki/Haskell_(programming_language))
-- [Learn you a Haskell](http://learnyouahaskell.com/chapters)
+- [Learn you a Haskell](https://learnyouahaskell.github.io/chapters.html)
 - [How a purely functional programming language can change your life](https://medium.freecodecamp.org/haskell-has-no-while-no-for-no-variables-and-will-change-you-16455c5d2426)
-- [The Haskell Programming Language](https://www.fpcomplete.com/haskell)
+- [The Haskell Programming Language (archived)](https://web.archive.org/web/20210513061651/https://www.fpcomplete.com/haskell/)
 - [Haskell Book](http://haskellbook.com/)
 - [A Brief Introduction to Haskell](https://www.kidscodecs.com/haskell/)
 - [Try Haskell](https://tryhaskell.org/)
@@ -34,13 +34,13 @@
 - [Glossary of terms for programming in Haskell](https://web.cecs.pdx.edu/~sheard/course/Cs163/Doc/Glossary.html)
 - [School of Haskell](https://www.schoolofhaskell.com/)
 - [Functional Programming](http://cs.lth.se/edan40/)
-- [Functional Programming using Haskell](https://www.mta.ca/~rrosebru/oldcourse/371199/haskell/paper.htm)
+- [Functional Programming using Haskell (archived)](https://web.archive.org/web/20221129050559/https://www.mta.ca/~rrosebru/oldcourse/371199/haskell/paper.htm)
 - [Edx, Introduction to Functional Programming](https://www.edx.org/course/introduction-functional-programming-delftx-fp101x-0)
 - [The University of Edinburgh](https://www.inf.ed.ac.uk/teaching/courses/inf1/fp/)
 - [Data Haskell](https://www.datahaskell.org/)
-- [Real World Haskell](http://book.realworldhaskell.org/read/)
-- [The Haskell Road to Logic, Math and Programming](https://fldit-www.cs.uni-dortmund.de/~peter/PS07/HR.pdf)
-- [Haskell Programming with Nested Types](https://personal.cis.strath.ac.uk/neil.ghani/papers/ghani-hosc09.pdf)
+- [Real World Haskell (archived)](https://web.archive.org/web/20210511162544/http://book.realworldhaskell.org/read/)
+- [The Haskell Road to Logic, Math and Programming (archived)](https://web.archive.org/web/20210507003953/https://fldit-www.cs.uni-dortmund.de/~peter/PS07/HR.pdf)
+- [Haskell Programming with Nested Types (archived)](https://web.archive.org/web/20220619080709/https://personal.cis.strath.ac.uk/neil.ghani/papers/ghani-hosc09.pdf)
 - [Awesome Haskell](https://github.com/krispo/awesome-haskell)
 - [Beginning with the Haskell Programming Language](http://gnosis.cx/publish/programming/Haskell.pdf)
 - [Functional Programming is Easy, and Good for You](http://felleisen.org/matthias/Presentations/11GS/gs.pdf)
@@ -110,7 +110,7 @@
 - [Programação Funcional](http://www.facom.ufu.br/~madriana/PF/)
 - [Blog HaskellBR](http://blog.haskellbr.com/)
 - [Programação Funcional com Haskell](https://folivetti.github.io/courses/BigData/PDF/Aula02.pdf)
-- [Wiki Zero](https://www.wikizero.com/pt/Haskell_(linguagem_de_programa%C3%A7%C3%A3o))
+- [Wikipedia](https://pt.wikipedia.org/wiki/Haskell_%28linguagem_de_programa%C3%A7%C3%A3o%29)
 </details>
 
 <details>
@@ -125,7 +125,7 @@
   <summary>Spanish</summary>
   
   ### Materials
-- [Aprende Haskell](http://aprendehaskell.es/content/Introduccion.html)
+- [Aprende Haskell (archived)](https://web.archive.org/web/20210502223908/http://aprendehaskell.es/content/Introduccion.html)
 - [Haskell: El Lenguaje Funcional](http://www.cs.us.es/~fsancho/?e=110)
 - [Lenguaje de programación Haskell](https://www.ecured.cu/Lenguaje_de_programaci%C3%B3n_Haskell)
 - [Una introducción agradable a Haskell](http://www.lcc.uma.es/~blas/pfHaskell/gentle/index.html)

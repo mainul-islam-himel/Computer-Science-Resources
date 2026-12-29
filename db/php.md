@@ -21,13 +21,13 @@
 - [Learn X in Y minutes](https://learnxinyminutes.com/docs/php/)
 - [Home and Learn](https://www.homeandlearn.co.uk/php/php.html)
 - [PHP Tutorials](https://www.killerphp.com/)
-- [Javatpoint](https://www.javatpoint.com/php-tutorial)
+- [Tpoint Tech (formerly Javatpoint)](https://www.tpointtech.com/php-tutorial)
 - [PHP Tutorial](http://www.tizag.com/phpT/)
 - [W3resource](https://www.w3resource.com/php/php-home.php)
 - [W3docs](https://www.w3docs.com/learn-php.html)
 - [Tutorial Republic](https://www.tutorialrepublic.com/php-tutorial/)
-- [Geeks for Geeks](https://www.geeksforgeeks.org/php/)
-- [PHPtpoint](https://www.phptpoint.com/php-tutorial/)
+- [Geeks for Geeks](https://www.geeksforgeeks.org/php/php-tutorial/)
+- [PHPtpoint (archived)](https://web.archive.org/web/20210511041045/https://phptpoint.com/php-tutorial/)
 - [PHP MySQL Tutorial](http://www.mysqltutorial.org/php-mysql/)
 - [Sitesbay](https://www.sitesbay.com/php/index)
 - [PHP Basics](https://www.howtoforge.com/php_programming_basics)
@@ -78,7 +78,6 @@
 - [Programmazione PHP](https://library.weschool.com/lezioni/internet-e-informatica/programmazione/php)
 - [Linguaggio PHP](http://pages.di.unipi.it/milazzo/teaching/AA1011-LabBD/PHP-ParteI.pdf)
 - [PHP e CMS](http://www.disit.org/axmedis/df7/00000-df7b82e2-0b8a-47be-87b6-407ceb794eeb/4/~saved-on-db-df7b82e2-0b8a-47be-87b6-407ceb794eeb.pdf)
-- [Il Linguaggio PHP](http://www.dis.uniroma1.it/~mecella/didattica/2012/PAS/Slides/11__PHP.pdf)
 </details>
 
 <details>
@@ -92,7 +91,7 @@
 - [Apostila PHP](http://www.etelg.com.br/paginaete/downloads/informatica/apostila_php.pdf)
 - [Curso de Linguagem PHP](http://www.etelg.com.br/paginaete/downloads/informatica/php.pdf)
 - [Programação Web PHP](https://sisacad.educacao.pe.gov.br/bibliotecavirtual/bibliotecavirtual/texto/CadernodeINFOLinguagemdeProgramaoparaWebRDDI.pdf)
-- [Curso PHP Web](https://homepages.dcc.ufmg.br/~igor/classes/cursophp/cursophp-aula1.pdf)
+- [Curso PHP Web (archived)](https://web.archive.org/web/20180712181014/http://homepages.dcc.ufmg.br:80/~igor/classes/cursophp/cursophp-aula1.pdf)
 - [Curso de PHP para Iniciantes](https://www.youtube.com/watch?v=F7KzJ7e6EAc&amp;list=PLHz_AreHm4dm4beCCCmW4xwpmLf6EHY9k)
 </details>
 
@@ -113,7 +112,7 @@
 - [Taller de PHP](http://tutoriales.altervista.org/trabajos/Manual_php_completo.pdf)
 - [PHP Aplicaciones](https://www.fdi.ucm.es/profesor/jpavon/web/33-PHP.pdf)
 - [Manual PHP](https://www.mundomanuales.com/manuales/3144.pdf)
-- [Desarrollo PHP](http://www.lsi.us.es/cursos/cursophp/apuntes/tema1.pdf)
+- [Desarrollo PHP (archived)](https://web.archive.org/web/20220128063713/http://www.lsi.us.es/cursos/cursophp/apuntes/tema1.pdf)
 - [Programación en PHP](https://upload.wikimedia.org/wikipedia/commons/d/d2/Programaci%C3%B3n_en_PHP.pdf)
 - [Programación en PHP](http://administraciondesistemas.pbworks.com/f/Manual_PHP5_Basico.pdf)
 </details>

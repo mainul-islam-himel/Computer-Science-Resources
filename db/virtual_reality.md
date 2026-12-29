@@ -7,16 +7,16 @@
 - [Wikipedia](https://en.wikipedia.org/wiki/Virtual_reality)
 - [What is Virtual Reality?](https://www.vrs.org.uk/virtual-reality/what-is-virtual-reality.html)
 - [How Virtual Reality Works](https://electronics.howstuffworks.com/gadgets/other-gadgets/virtual-reality.htm)
-- [Virtual Reality 101](https://www.cnet.com/special-reports/vr101/)
+- [Virtual Reality 101 (archived)](https://web.archive.org/web/20210614205120/https://www.cnet.com/special-reports/vr101/)
 - [Virtual Reality](https://www.explainthatstuff.com/virtualreality.html)
 - [Singularity Hub](https://singularityhub.com/tag/virtual-reality/)
 - [Reddit Community](https://www.reddit.com/r/virtualreality/)
 - [Steven M. LaValle Book](http://vr.cs.uiuc.edu/)
 - [EE267 Stanford Virtual Reality](https://stanford.edu/class/ee267/)
-- [NPTEL Course](https://nptel.ac.in/courses/106106138/1)
+- [NPTEL Course](https://nptel.ac.in/courses/106106138)
 - [MIT VR News](https://news.mit.edu/topic/augmented-and-virtual-reality)
 - [Virtual Reality Article](https://arxiv.org/pdf/0903.4314.pdf)
-- [An Intro into VR Environments](https://www.it.uu.se/edu/course/homepage/igs/ht06/lect/F1_igs_intro_vr.pdf)
+- [An Intro into VR Environments (archived)](https://web.archive.org/web/20210117164300/https://www.it.uu.se/edu/course/homepage/igs/ht06/lect/F1_igs_intro_vr.pdf)
 - [Brief Introduction of VR](https://www.ijser.org/researchpaper/Brief-Introduction-of-Virtual-Reality-its-Challenges.pdf)
 - [Chapter 15: Virtual Reality](https://courses.cs.washington.edu/courses/cse576/book/ch15.pdf)
 - [The Complete Guide to Virtual Reality](https://www.theguardian.com/technology/2016/nov/10/virtual-reality-guide-headsets-apps-games-vr)
@@ -25,7 +25,7 @@
 - [An Introduction to VR (MIT)](https://web.mit.edu/16.459/www/VR1.pdf)
 - [Virtual Reality Glossary](https://www.iab.com/wp-content/uploads/2018/07/IAB_VR-AR_Glossary_v5b.pdf)
 - [The Virtual and the Real](http://consc.net/papers/virtual.pdf)
-- [VR/AR White Paper](http://www-file.huawei.com/-/media/CORPORATE/PDF/ilab/vr-ar-en.pdf)
+- [VR/AR White Paper (archived)](https://web.archive.org/web/20210920045210/https://www-file.huawei.com/-/media/CORPORATE/PDF/ilab/vr-ar-en.pdf)
 - [Virtual Reality - Computerphile](https://www.youtube.com/watch?v=PJ5LJkpwBAI&list=PLzH6n4zXuckrOPXf9THuMOKnXnUJ55xw5)
 </details>
 
@@ -43,7 +43,7 @@
   ### Materials
 - [Virtuelle Realität und E-Learning](https://www.e-teaching.org/didaktik/gestaltung/vr/vr.pdf)
 - [VR/AR](https://projektzukunft.berlin.de/fileadmin/user_upload/pdf/studien/VR_Zusammenfassung_final.pdf)
-- [Virtuelle Realität](https://www.techfak.uni-bielefeld.de/ags/wbski/lehre/digiSA/SS07/MMI07/MMI07_files/Latoschik-VR-Mainz.pdf)
+- [Virtuelle Realität (archived)](https://web.archive.org/web/20070611160827/http://www.techfak.uni-bielefeld.de/ags/wbski/lehre/digiSA/SS07/MMI07/MMI07_files/Latoschik-VR-Mainz.pdf)
 </details>
 
 <details>
@@ -51,7 +51,6 @@
   
   ### Materials
 - [Introduzione alla Realtá Aumentada](https://vision.unipv.it/corsi/InformationTechnology/IT_AR.pdf)
-- [Introduzione alla Realtá Virtuale](http://www.mimos.it/chirurgiavirtuale/DePaolis.pdf)
 </details>
 
 <details>
