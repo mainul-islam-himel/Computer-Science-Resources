@@ -1,0 +1,42 @@
+# Large Language Models
+
+<details>
+  <summary>English</summary>
+  
+  ### Materials
+- [Andrej Karpathy: Intro to Large Language Models](https://www.youtube.com/watch?v=zjkBMFhNj_g)
+- [Andrej Karpathy: Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI)
+- [Andrej Karpathy: Let's Build GPT from Scratch](https://www.youtube.com/watch?v=kCc8FmEb1nY)
+- [Andrej Karpathy: Let's Build the GPT Tokenizer](https://www.youtube.com/watch?v=zduSFxRajkE)
+- [Stanford CS336: Language Modeling from Scratch](https://cs336.stanford.edu/)
+- [Stanford CS25: Transformers United](https://web.stanford.edu/class/cs25/)
+- [Princeton COS 597G: Understanding Large Language Models](https://www.cs.princeton.edu/courses/archive/fall22/cos597G/)
+- [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1)
+- [mlabonne: LLM Course](https://github.com/mlabonne/llm-course)
+- [LLMs from Scratch (Code)](https://github.com/rasbt/LLMs-from-scratch)
+- [nanoGPT](https://github.com/karpathy/nanoGPT)
+- [nanochat](https://github.com/karpathy/nanochat)
+- [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)
+- [The Annotated Transformer](https://nlp.seas.harvard.edu/annotated-transformer/)
+- [Transformer Explainer (Interactive)](https://poloclub.github.io/transformer-explainer/)
+- [LLM Visualization (Interactive)](https://bbycroft.net/llm)
+- [Lil'Log](https://lilianweng.github.io/)
+- [Sebastian Raschka: Ahead of AI](https://magazine.sebastianraschka.com/)
+- [The Ultra-Scale Playbook: Training LLMs on GPU Clusters](https://huggingface.co/spaces/nanotron/ultrascale-playbook)
+- [How to Scale Your Model](https://jax-ml.github.io/scaling-book/)
+- [RLHF Book](https://rlhfbook.com/)
+- [Hugging Face Transformers](https://huggingface.co/docs/transformers/index)
+- [Prompt Engineering Guide](https://www.promptingguide.ai/)
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
+- [Language Models are Few-Shot Learners (GPT-3)](https://arxiv.org/abs/2005.14165)
+- [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361)
+- [Training Compute-Optimal Large Language Models (Chinchilla)](https://arxiv.org/abs/2203.15556)
+- [Training Language Models to Follow Instructions with Human Feedback](https://arxiv.org/abs/2203.02155)
+- [Constitutional AI: Harmlessness from AI Feedback](https://arxiv.org/abs/2212.08073)
+- [Direct Preference Optimization](https://arxiv.org/abs/2305.18290)
+- [Chain-of-Thought Prompting](https://arxiv.org/abs/2201.11903)
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)
+- [FlashAttention](https://arxiv.org/abs/2205.14135)
+- [Mixtral of Experts](https://arxiv.org/abs/2401.04088)
+- [DeepSeek-R1](https://arxiv.org/abs/2501.12948)
+</details>
